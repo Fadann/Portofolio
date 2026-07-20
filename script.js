@@ -317,42 +317,74 @@ const projectData = {
     "1": {
         title: "HabiTech Mobile App",
         category: "Mobile Application (Flutter & Firebase)",
-        description: "HabiTech adalah aplikasi pengelola kebiasaan (*habit tracker*) interaktif yang dibangun menggunakan Flutter. Terintegrasi penuh dengan Cloud Firestore secara real-time, sistem autentikasi Firebase, dan grafik analitik progres harian pengguna.",
-        tags: ["Flutter", "Dart", "Firebase Firestore", "State Management", "Push Notification"],
-        link: "https://github.com/fauzi"
+        description: "HabiTech adalah aplikasi pelacak kebiasaan (habit tracker) interaktif yang dirancang dengan arsitektur Flutter modern. Menyediakan analitik statistik harian, pengingat notifikasi cerdas, serta sinkronisasi data real-time.",
+        hardware: ["Smartphone Android / iOS", "Push Notification System"],
+        software: ["Flutter 3.x SDK", "Dart Language", "Firebase Firestore (NoSQL)", "Firebase Authentication", "Provider State Management"],
+        features: [
+            "Autentikasi Pengguna Aman via Firebase Auth",
+            "Pelacakan Kebiasaan Harian dengan Kalender Interaktif",
+            "Sinkronisasi Data Real-time Multi-Perangkat",
+            "Grafik Analitik Progress & Streak Kebiasaan"
+        ],
+        tags: ["Flutter", "Dart", "Firebase Firestore", "NoSQL", "State Management"],
+        link: "https://github.com/Fadann/Portofolio"
     },
     "2": {
         title: "Smart Water Quality Monitor",
         category: "Internet of Things (ESP32 System)",
-        description: "Sistem pemantauan kualitas air otomatis yang dirancang menggunakan mikrokontroler ESP32. Mengukur tingkat keasaman (pH), total padatan terlarut (TDS), dan kekeruhan (turbiditas) secara real-time yang diunggah ke dashboard IoT.",
-        tags: ["ESP32", "C++", "Sensors Calibration", "MQTT / HTTP", "IoT Cloud"],
-        link: "https://github.com/fauzi"
+        description: "Sistem pemantauan kualitas air otomatis berbasis mikrokontroler ESP32 untuk mengukur tingkat keasaman (pH), total padatan terlarut (TDS), dan suhu air secara presisi tinggi yang diunggah ke dashboard Cloud.",
+        hardware: ["ESP32 DevKit V1", "Sensor pH Air DFRobot", "Sensor TDS Meter", "Sensor Suhu DS18B20", "Modul Relay 2-Channel", "Layar OLED 0.96\" I2C"],
+        software: ["Arduino C++", "Protobuf / MQTT / HTTP API", "Firebase Realtime Database", "Arduino IDE", "Multimeter & PCB Custom"],
+        features: [
+            "Pembacaan Sensor pH, TDS, dan Suhu Air Real-time",
+            "Kontrol Otomatis Relay Pompa Air Filter saat Kadar Abnormal",
+            "Upload Data Sensor Otomatis ke Cloud Dashboard",
+            "Sistem Kalibrasi Sensorik Presisi Tinggi (99% Akurasi)"
+        ],
+        tags: ["ESP32", "Arduino C++", "Sensor pH & TDS", "Relay Control", "IoT Cloud"],
+        link: "https://github.com/Fadann/Portofolio"
     },
     "3": {
         title: "Line Follower Robot PID",
         category: "Robotika Terapan & Embedded Control",
-        description: "Robot pelacak garis tingkat lanjut yang dikontrol oleh algoritma PID adaptif. Dilengkapi dengan array sensor warna TCS3200 dan kalibrasi otomatis untuk navigasi presisi di lintasan berkecepatan tinggi.",
-        tags: ["Arduino C++", "Kontrol PID", "TCS3200", "Motor Driver L298N", "Hardware Tuning"],
-        link: "https://github.com/fauzi"
+        description: "Robot pelacak garis berkecepatan tinggi yang dikontrol oleh algoritma PID adaptif. Dilengkapi dengan array sensor warna TCS3200 dan sistem tuning respon cepat untuk navigasi lintasan kompleks.",
+        hardware: ["Mikrokontroler ATmega328P / Arduino", "Driver Motor DC L298N / TB6612FNG", "Motor DC Gearbox High RPM", "Array Sensor Warna TCS3200", "Baterai LiPo 12V 2200mAh"],
+        software: ["Arduino C++", "Algoritma Kontrol PID (Kp, Ki, Kd)", "PWM Motor Speed Tuning", "Arduino IDE"],
+        features: [
+            "Navigasi Garis Presisi Tinggi pada Lintasan Berbelok Tajam",
+            "Sistem Kontrol PID Adaptif dengan Respon Milidetik",
+            "Kalibrasi Garis Hitam/Putih Otomatis pada Sensor",
+            "Mode Kecepatan Tinggi (High-Speed Circuit Navigation)"
+        ],
+        tags: ["Kontrol PID", "Arduino C++", "Sensor TCS3200", "L298N", "Hardware Tuning"],
+        link: "https://github.com/Fadann/Portofolio"
     },
     "4": {
         title: "Firebase Cloud Architecture",
         category: "Backend & Cloud Infrastructure",
-        description: "Perancangan backend NoSQL scalable menggunakan Google Firebase Cloud Firestore, Security Rules, Firebase Auth, dan Cloud Functions untuk mendukung sinkronisasi data cepat antara aplikasi mobile dan node IoT.",
-        tags: ["Firebase", "Cloud Firestore", "Security Rules", "NoSQL Architecture", "REST API"],
-        link: "https://github.com/fauzi"
+        description: "Perancangan backend NoSQL scalable menggunakan Google Firebase Cloud Firestore, Security Rules, dan Firebase Authentication untuk menjembatani sinkronisasi cepat antara simpul IoT dan aplikasi mobile.",
+        hardware: ["Cloud Server Infrastructure", "Gateway Node IoT"],
+        software: ["Google Cloud Firestore", "Firebase Security Rules", "Firebase Authentication", "Node.js Cloud Functions", "Postman API Tester"],
+        features: [
+            "Arsitektur Basis Data NoSQL Scalable & High Throughput",
+            "Aturan Keamanan (Security Rules) Proteksi Akses Data",
+            "Integrasi WebSocket & RESTful API untuk Hardware IoT",
+            "Otomasisasi Trigger Data via Cloud Functions"
+        ],
+        tags: ["Firebase", "Cloud Firestore", "Security Rules", "NoSQL", "REST API"],
+        link: "https://github.com/Fadann/Portofolio"
     }
 };
 
 function initProjectModal() {
     const modal = document.getElementById("project-modal");
     const closeBtn = document.getElementById("modal-close");
-    const openBtns = document.querySelectorAll(".open-modal");
+    const cards = document.querySelectorAll(".portfolio-card");
 
-    openBtns.forEach((btn) => {
-        btn.addEventListener("click", (e) => {
-            e.preventDefault();
-            const id = btn.getAttribute("data-id");
+    cards.forEach((card) => {
+        card.style.cursor = "pointer";
+        card.addEventListener("click", (e) => {
+            const id = card.getAttribute("data-id");
             const data = projectData[id];
 
             if (data) {
@@ -361,6 +393,24 @@ function initProjectModal() {
                 document.getElementById("modal-description").innerText = data.description;
                 document.getElementById("modal-link").setAttribute("href", data.link);
 
+                // Render Hardware & Software Breakdown
+                const techGrid = document.getElementById("modal-tech-grid");
+                techGrid.innerHTML = `
+                    <div class="modal-tech-box">
+                        <strong>🔌 Perangkat Keras (Hardware):</strong>
+                        <ul>${data.hardware.map(h => `<li>• ${h}</li>`).join('')}</ul>
+                    </div>
+                    <div class="modal-tech-box">
+                        <strong>💻 Perangkat Lunak & Protocol:</strong>
+                        <ul>${data.software.map(s => `<li>• ${s}</li>`).join('')}</ul>
+                    </div>
+                `;
+
+                // Render Features
+                const featContainer = document.getElementById("modal-features");
+                featContainer.innerHTML = data.features.map(f => `<li style="margin-bottom:6px;">⚡ ${f}</li>`).join('');
+
+                // Render Tags
                 const tagsContainer = document.getElementById("modal-tags");
                 tagsContainer.innerHTML = "";
                 data.tags.forEach((tag) => {

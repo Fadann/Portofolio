@@ -645,11 +645,21 @@
     <div class="modal-overlay" id="project-modal">
         <div class="modal-content">
             <button class="modal-close" id="modal-close">&times;</button>
-            <h3 id="modal-title" style="font-size: 1.6rem; font-weight: 800; margin-bottom: 12px; color: var(--accent-amber);"></h3>
+            <h3 id="modal-title" style="font-size: 1.6rem; font-weight: 800; margin-bottom: 8px; color: var(--accent-amber);"></h3>
             <p id="modal-category" style="font-size: 0.85rem; color: var(--accent-cyan); font-weight: 700; text-transform: uppercase; margin-bottom: 16px;"></p>
-            <p id="modal-description" style="line-height: 1.7; color: var(--text-secondary); margin-bottom: 25px;"></p>
+            
+            <p id="modal-description" style="line-height: 1.7; color: var(--text-secondary); margin-bottom: 20px;"></p>
+
+            <div class="modal-section-title">🛠️ Perangkat, Hardware & Software yang Digunakan:</div>
+            <div class="modal-tech-grid" id="modal-tech-grid"></div>
+
+            <div class="modal-section-title">⚡ Fitur Utama Proyek:</div>
+            <ul id="modal-features" style="list-style: none; margin-bottom: 20px; font-size: 0.9rem; color: var(--text-secondary);"></ul>
+
+            <div class="modal-section-title" style="margin-top: 15px;">🏷️ Tag Teknologi:</div>
             <div id="modal-tags" style="display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 25px;"></div>
-            <a href="#" id="modal-link" target="_blank" class="btn-primary" style="display: inline-flex;">Lihat Repositori / Live Demo</a>
+
+            <a href="#" id="modal-link" target="_blank" class="btn-primary" style="display: inline-flex;">Lihat Repositori GitHub / Live Demo</a>
         </div>
     </div>
 
