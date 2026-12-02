@@ -1924,11 +1924,13 @@ class BouncyPlatform {
                 if (response.ok && (result.success === "true" || result.success === true)) {
                     showToast(`Terima kasih ${name}, pesan Anda berhasil dikirim ke email!`);
                     form.reset();
+                } else if (result.message && result.message.toLowerCase().includes("activat")) {
+                    showToast("Cek Gmail Anda (Kotak Masuk/Spam) untuk klik Activate Form!");
                 } else {
                     throw new Error(result.message || "Gagal mengirim pesan");
                 }
             } catch (err) {
-                showToast("Gagal mengirim pesan. Coba lagi atau klik Email Direct.");
+                showToast(err.message || "Gagal mengirim pesan. Coba lagi atau klik Email Direct.");
             } finally {
                 if (submitBtn) {
                     submitBtn.disabled = false;
