@@ -1,668 +1,910 @@
 <!DOCTYPE html>
 <html lang="id">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portofolio | Fauzi Dwi Arif Nugroho - IoT & Mobile Developer</title>
-    <meta name="description" content="Portofolio resmi Fauzi Dwi Arif Nugroho. Spesialis dalam Pengembangan Aplikasi Mobile (Flutter), Sistem IoT (ESP32), dan Robotika Terapan.">
-    <link rel="stylesheet" href="1.css">
+    <meta name="robots" content="noindex, nofollow">
+    <title>Fauzi Dwi Arif Nugroho &mdash; IoT &amp; Mobile Developer</title>
+    <meta name="description"
+        content="Portofolio resmi Fauzi Dwi Arif Nugroho. Spesialis dalam Pengembangan Aplikasi Mobile (Flutter), Sistem IoT (ESP32), dan Software.">
+    <link rel="stylesheet" href="1.css?v=23">
 </head>
-<body data-theme="classic-gold">
+
+<body>
 
     <!-- SCROLL PROGRESS INDICATOR -->
     <div id="scroll-progress"></div>
 
-    <!-- AMBIENT GLOW BACKGROUND BLOBS -->
-    <div class="ambient-glow-container">
-        <div class="glow-blob glow-blob-1"></div>
-        <div class="glow-blob glow-blob-2"></div>
-        <div class="glow-blob glow-blob-3"></div>
-    </div>
-
     <!-- NAVIGASI ATAS -->
-    <nav class="navbar" id="navbar">
-        <div class="logo">
-            FAUZI<span>.</span>
+    <header class="site-header" id="navbar">
+        <div class="header-inner">
+            <div class="nav-brand-group">
+                <a href="#hero" class="logo">Fadannn</a>
+                <button type="button" class="availability-badge available" id="availability-badge"
+                    title="Klik untuk mengubah status ketersediaan magang">
+                    <span class="status-pulse-dot"></span>
+                    <span class="status-text">Terbuka untuk Magang</span>
+                </button>
+            </div>
+
+            <nav class="nav-right-container" aria-label="Navigasi Utama">
+                <ul class="nav-links" id="nav-links">
+                    <li><a href="#hero" class="active">Beranda</a></li>
+                    <li><a href="#about">Tentang</a></li>
+                    <li><a href="#projects">Proyek</a></li>
+                    <li><a href="#experience">Pengalaman</a></li>
+                    <li><a href="#timeline">Timeline</a></li>
+                    <li><a href="#certs">Sertifikat</a></li>
+                    <li><a href="#contact">Kontak</a></li>
+                </ul>
+
+                    <a href="CV_Fauzi_Dwi_Arif_Nugroho.pdf" download="CV_Fauzi_Dwi_Arif_Nugroho.pdf"
+                        id="download-cv-btn" class="btn-nav-cv">
+                        <svg width="15" height="15" fill="none" stroke="currentColor" stroke-width="2"
+                            viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round"
+                                d="M3 16.5v2.25A2.25 2.25 0 005.25 21h13.5A2.25 2.25 0 0021 18.75V16.5M16.5 12L12 16.5m0 0L7.5 12m4.5 4.5V3" />
+                        </svg>
+                        <span>Unduh CV</span>
+                    </a>
+
+                    <button type="button" class="mobile-toggle" id="mobile-toggle" aria-label="Buka menu navigasi" aria-expanded="false">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </button>
+            </nav>
         </div>
+    </header>
 
-        <div class="nav-right-container">
-            <ul class="nav-links" id="nav-links">
-                <li><a href="#hero" class="active">Beranda</a></li>
-                <li><a href="#about">Tentang & Keahlian</a></li>
-                <li><a href="#simulator">Simulasi IoT</a></li>
-                <li><a href="#timeline">Timeline</a></li>
-                <li><a href="#projects">Proyek</a></li>
-                <li><a href="#certs">Sertifikat</a></li>
-                <li><a href="#contact">Kontak</a></li>
-            </ul>
+    <!-- MAIN CONTAINER -->
+    <main class="page-container">
 
-            <!-- THEME COLOR SWITCHER -->
-            <div class="theme-picker" title="Pilih Tema Warna Web">
-                <div class="theme-dot amber" data-theme="amber" title="Amber Sunset"></div>
-                <div class="theme-dot cyan" data-theme="cyan" title="Cyan Electric"></div>
-                <div class="theme-dot emerald" data-theme="emerald" title="Emerald Matrix"></div>
-                <div class="theme-dot violet" data-theme="violet" title="Cyber Violet"></div>
-                <div class="theme-dot classic-gold active" data-theme="classic-gold" title="Classic Gold & Charcoal"></div>
-                <div class="theme-dot classic-silver" data-theme="classic-silver" title="Classic Platinum Silver"></div>
-                <div class="theme-dot classic-navy" data-theme="classic-navy" title="Classic Royal Navy & Gold"></div>
-            </div>
-
-            <div class="mobile-toggle" id="mobile-toggle" aria-label="Toggle navigation">
-                <span></span>
-                <span></span>
-                <span></span>
-            </div>
-        </div>
-    </nav>
-
-    <!-- AREA KONTEN UTAMA -->
-    <main>
-        <!-- HERO SECTION -->
-        <section id="hero">
-            <div class="hero-container">
-                <div class="hero-text">
-                    <div class="greeting-pill">
-                        <svg width="16" height="16" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
-                        Selamat Datang di Portofolio Saya
-                    </div>
-                    <h1>Saya Fauzi Dwi Arif N.</h1>
-                    
-                    <div class="title-badge-box">
-                        <div class="title-badge">
-                            <span class="typed-text"></span><span class="cursor">&nbsp;</span>
-                        </div>
-                    </div>
-                    
-                    <p class="hero-desc">Saya merancang sistem tertanam (*embedded systems*) dan membangun aplikasi mobile responsif berbasis Flutter & IoT yang presisi, efisien, dan fungsional.</p>
-                    
-                    <div class="hero-actions">
-                        <a href="#contact" class="btn-primary">
-                            Hubungi Saya
-                            <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
-                        </a>
-                        <a href="#projects" class="btn-secondary">
-                            Lihat Proyek
-                            <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 11H5m14 0l-4-4m4 4l-4 4"/></svg>
-                        </a>
-                        <a href="#" id="download-cv-btn" class="btn-cv">
-                            <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 16.5v2.25A2.25 2.25 0 005.25 21h13.5A2.25 2.25 0 0021 18.75V16.5M16.5 12L12 16.5m0 0L7.5 12m4.5 4.5V3"/></svg>
-                            Unduh CV / Resume
-                        </a>
+        <!-- HERO BENTO SECTION -->
+        <section id="hero" class="hero-section">
+            <div class="hero-bento-grid">
+                <!-- MAIN HERO INTRO CARD (8 COLS) -->
+                <div class="bento-card hero-main-card">
+                    <div class="eyebrow-row">
+                        <span class="mono-pill">S1 TEKNIK KOMPUTER &bull; UBT</span>
                     </div>
 
-                    <!-- STAT COUNTERS -->
-                    <div class="hero-stats">
-                        <div class="stat-item">
-                            <h3 class="counter" data-target="15">0</h3>
-                            <p>Proyek Selesai</p>
-                        </div>
-                        <div class="stat-item">
-                            <h3 class="counter" data-target="99">0</h3>
-                            <p>% Presisi Hardware</p>
-                        </div>
-                        <div class="stat-item">
-                            <h3 class="counter" data-target="3">0</h3>
-                            <p>Tahun Pengalaman</p>
-                        </div>
+                    <h1 class="hero-title">Fauzi Dwi Arif Nugroho</h1>
+
+                    <div class="hero-edu-plain">
+                        <p class="hero-edu-line">
+                            S1 Teknik Komputer &bull; Universitas Borneo Tarakan (2022 &ndash; 2026) &bull; IPK 3.63 / 4.00
+                        </p>
+                        <p class="hero-edu-thesis-line">
+                            Tugas Akhir:
+                            <a href="#habitech-featured" class="hero-edu-title-link">
+                                Rancang Bangun Sistem Monitoring Tempat Penampungan Air (TPA) untuk Deteksi Potensi Perindukan Nyamuk Berbasis IoT
+                            </a>
+                        </p>
                     </div>
-                </div>
-                
-                <div class="hero-image">
-                    <div class="photo-glow-frame">
-                        <div class="photo-box">
-                            <img src="foto.jpg" alt="Foto Profil Fauzi Dwi Arif Nugroho">
-                        </div>
-                        <div class="floating-badge">
-                            <div class="floating-badge-icon">
-                                <svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
-                            </div>
-                            <div class="floating-badge-text">
-                                <span>Spesialisasi</span>
-                                <strong>IoT & Mobile Apps</strong>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
 
-        <!-- FITUR 1: SIMULASI LIVE IOT (INTERACTIVE WIDGET) -->
-        <section id="simulator" class="sim-section">
-            <div class="section-heading">
-                <h2>Simulasi Live IoT Sensor</h2>
-                <p>Uji coba simulasi kontrol sensor & relay IoT secara real-time langsung di browser</p>
-                <hr>
-            </div>
+                    <p class="hero-desc">
+                        Lulusan baru S1 Teknik Komputer yang terbiasa mengerjakan pembuatan aplikasi berbasis web dan
+                        mobile yang fungsional, sekaligus teliti dalam mengelola dokumentasi teknis maupun penyusunan
+                        laporan yang rapi dan terstruktur. Memiliki semangat belajar yang tinggi dan siap berkontribusi
+                        mendukung kelancaran operasional tim melalui kesempatan magang atau kerja.
+                    </p>
 
-            <div class="sim-container hidden">
-                <div class="sim-info">
-                    <h3>Interactive Sensor Dashboard</h3>
-                    <p>Geser slider sensor di bawah ini untuk mensimulasikan pembacaan sensor pH & Suhu Air ESP32, atau aktifkan switch relay untuk mengontrol pompa secara virtual.</p>
-
-                    <div class="sim-controls">
-                        <!-- Control 1: pH Level -->
-                        <div class="control-group">
-                            <div class="control-label">
-                                <span>Tingkat Kualitas Air (pH)</span>
-                                <span class="value" id="ph-val">7.2 pH</span>
-                            </div>
-                            <input type="range" min="0" max="14" step="0.1" value="7.2" class="range-input" id="ph-slider">
+                    <div class="hero-bottom-bar">
+                        <div class="hero-actions">
+                            <a href="#contact" class="btn-primary">
+                                Hubungi Saya
+                                <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"
+                                    viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3" />
+                                </svg>
+                            </a>
+                            <a href="#projects" class="btn-secondary">Lihat Proyek</a>
                         </div>
 
-                        <!-- Control 2: Suhu Air -->
-                        <div class="control-group">
-                            <div class="control-label">
-                                <span>Suhu Air (°C)</span>
-                                <span class="value" id="temp-val">27.5 °C</span>
-                            </div>
-                            <input type="range" min="10" max="50" step="0.5" value="27.5" class="range-input" id="temp-slider">
-                        </div>
-
-                        <!-- Control 3: Relay Switch -->
-                        <div class="control-group toggle-switch-box">
-                            <div class="control-label" style="margin-bottom:0;">
-                                <span>Status Relay Pompa Otomatis</span>
-                            </div>
-                            <label class="switch">
-                                <input type="checkbox" id="relay-toggle" checked>
-                                <span class="slider"></span>
-                            </label>
+                        <div class="hero-social-row">
+                            <a href="https://github.com/Fadann/Portofolio" target="_blank" rel="noopener noreferrer" class="icon-circle-btn"
+                                aria-label="GitHub" title="GitHub">
+                                <svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24">
+                                    <path
+                                        d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z" />
+                                </svg>
+                            </a>
+                            <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="icon-circle-btn" aria-label="LinkedIn"
+                                title="LinkedIn">
+                                <svg width="17" height="17" fill="currentColor" viewBox="0 0 24 24">
+                                    <path
+                                        d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z" />
+                                </svg>
+                            </a>
+                            <a href="mailto:fauzidwiarifnugrh@gmail.com" class="icon-circle-btn" aria-label="Email"
+                                title="Email">
+                                <svg width="17" height="17" fill="none" stroke="currentColor" stroke-width="2"
+                                    viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round"
+                                        d="M21.75 6.75v10.5a2.25 2.25 0 01-2.25 2.25h-15a2.25 2.25 0 01-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0019.5 4.5h-15a2.25 2.25 0 00-2.25 2.25m19.5 0v.243a2.25 2.25 0 01-1.07 1.916l-7.5 4.615a2.25 2.25 0 01-2.36 0L3.32 8.91a2.25 2.25 0 01-1.07-1.916V6.75" />
+                                </svg>
+                            </a>
                         </div>
                     </div>
                 </div>
 
-                <!-- SIMULATOR DISPLAY BOARD -->
-                <div class="sim-dashboard">
-                    <div class="dash-header">
-                        <h4>
-                            <span class="live-indicator"></span>
-                            ESP32 Node Online
-                        </h4>
-                        <span style="font-size: 0.78rem; color: var(--text-muted);">Protocol: MQTT / WebSockets</span>
+                <!-- PROFILE PHOTO CARD (4 COLS) -->
+                <div class="bento-card hero-profile-card">
+                    <div class="profile-photo-frame">
+                        <img src="Foto Profil.jpeg" alt="Foto Profil Fauzi Dwi Arif Nugroho">
                     </div>
-
-                    <div class="dash-grid">
-                        <div class="dash-card">
-                            <span>Nilai pH Saat Ini</span>
-                            <h2 id="dash-ph-display">7.2</h2>
-                        </div>
-                        <div class="dash-card">
-                            <span>Suhu Air Saat Ini</span>
-                            <h2 id="dash-temp-display">27.5°C</h2>
-                        </div>
-                    </div>
-
-                    <div class="status-indicator-box">
-                        <div>
-                            <span style="font-size: 0.8rem; color: var(--text-muted); display:block;">Status Pompa Filter:</span>
-                            <strong id="dash-pump-status" style="font-size: 0.95rem;">Aktif (Aktuator Menyala)</strong>
-                        </div>
-                        <span class="status-badge" id="dash-badge">AKTIF</span>
+                    <div class="profile-caption">
+                        <strong>Fauzi Dwi Arif Nugroho ( Fadan )</strong>
                     </div>
                 </div>
             </div>
         </section>
 
         <!-- ABOUT & KEAHLIAN SECTION -->
-        <section id="about" class="about-section">
-            <div class="section-heading">
-                <h2>Keahlian Utama</h2>
-                <p>Kombinasi bidang Perangkat Lunak dan Perangkat Keras yang saya kuasai</p>
-                <hr>
-            </div>
-            
-            <div class="skills-grid">
-                <!-- Skill 1 -->
-                <div class="glass-box hidden">
-                    <div class="skill-icon-wrapper">
-                        <svg width="28" height="28" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 18h.01M8 21h8a2 2 0 002-2V5a2 2 0 00-2-2H8a2 2 0 00-2 2v14a2 2 0 002 2z"/></svg>
-                    </div>
-                    <h4>Pengembangan Mobile</h4>
-                    <p>Membangun antarmuka aplikasi lintas platform yang cepat, indah, dan responsif menggunakan Flutter & integrasi Firebase real-time.</p>
-                    <div class="skill-bar-container">
-                        <div class="skill-bar-item">
-                            <div class="skill-bar-info"><span>Flutter & Dart</span><span>90%</span></div>
-                            <div class="skill-progress-bg"><div class="skill-progress-fill" data-progress="90%"></div></div>
-                        </div>
-                    </div>
+        <section id="about" class="section-block hidden">
+            <div class="section-header">
+                <div>
+                    <span class="section-kicker">PROFIL &amp; KOMPETENSI</span>
+                    <h2 class="section-title">Tentang Saya &amp; Keahlian Utama</h2>
                 </div>
-
-                <!-- Skill 2 -->
-                <div class="glass-box hidden">
-                    <div class="skill-icon-wrapper" style="color: var(--accent-cyan); background: rgba(56, 189, 248, 0.12);">
-                        <svg width="28" height="28" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 3v2m6-2v2M9 19v2m6-2v2M3 9h2m-2 6h2m14-6h2m-2 6h2M7 19h10a2 2 0 002-2V7a2 2 0 00-2-2H7a2 2 0 00-2 2v10a2 2 0 002 2zM9 9h6v6H9V9z"/></svg>
-                    </div>
-                    <h4>Sistem IoT (Embedded)</h4>
-                    <p>Perancangan topologi, skematik sirkuit, dan pemrograman mikrokontroler (ESP32/Arduino) untuk akuisisi data sensor presisi tinggi.</p>
-                    <div class="skill-bar-container">
-                        <div class="skill-bar-item">
-                            <div class="skill-bar-info"><span>ESP32 & C++</span><span>95%</span></div>
-                            <div class="skill-progress-bg"><div class="skill-progress-fill" data-progress="95%"></div></div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Skill 3 -->
-                <div class="glass-box hidden">
-                    <div class="skill-icon-wrapper" style="color: #a855f7; background: rgba(168, 85, 247, 0.12);">
-                        <svg width="28" height="28" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z"/></svg>
-                    </div>
-                    <h4>Robotika Terapan</h4>
-                    <p>Implementasi logika algoritma kontrol PID adaptif dan kalibrasi perangkat keras untuk navigasi otomatis robot (Line Follower).</p>
-                    <div class="skill-bar-container">
-                        <div class="skill-bar-item">
-                            <div class="skill-bar-info"><span>Algoritma PID</span><span>88%</span></div>
-                            <div class="skill-progress-bg"><div class="skill-progress-fill" data-progress="88%"></div></div>
-                        </div>
-                    </div>
-                </div>
+                <p class="section-subtitle">Kombinasi perangkat lunak, mikrokontroler tertanam, dan software kreatif</p>
             </div>
 
-            <!-- ABOUT ME DETAIL -->
-            <div class="section-heading" style="margin-top: 60px;">
-                <h2>Tentang Saya</h2>
-                <hr>
-            </div>
+            <div class="about-bento-grid">
+                <!-- TENTANG SAYA (5 COLS) -->
+                <div class="bento-card about-bio-card">
+                    <h3>Tentang Saya</h3>
+                    <p>
+                        Saya merupakan mahasiswa S1 Teknik Komputer Universitas Borneo Tarakan yang memiliki minat
+                        mendalam pada bidang teknologi informasi, pengembangan sistem berbasis Internet of Things
+                        (IoT), dan aplikasi mobile.
+                    </p>
 
-            <div class="about-me-container">
-                <div class="about-image hidden">
-                    <div class="photo-glow-frame" style="width: 290px; height: 370px;">
-                        <div class="photo-box">
-                            <img src="foto.jpg" alt="Fauzi Dwi Arif N. Saat Beraktivitas">
-                        </div>
-                    </div>
-                </div>
-                <div class="about-text hidden">
-                    <p style="line-height: 1.8; font-size: 1.05rem; color: var(--text-secondary); margin-bottom: 25px;">Saya merupakan mahasiswa S1 Teknik Komputer Universitas Borneo Tarakan yang memiliki minat mendalam pada bidang teknologi informasi, pengembangan sistem berbasis Internet of Things (IoT), dan aplikasi mobile. Berpengalaman sebagai Asisten Praktikum Elektronika, saya pernah berkontribusi dalam pengembangan Learning Management System (LMS) Moodle serta merancang sistem IoT yang terintegrasi dengan aplikasi mobile. Saya adalah pribadi yang disiplin, mudah beradaptasi, serta mampu bekerja secara mandiri maupun dalam tim. Melalui program magang, saya berkomitmen untuk memperluas pengalaman profesional sekaligus mengembangkan kompetensi di industri teknologi.</p>
+                    <p>
+                        Berpengalaman sebagai Asisten Praktikum Elektronika, saya pernah berkontribusi dalam
+                        pengembangan Learning Management System (LMS) Moodle serta merancang sistem IoT yang
+                        terintegrasi dengan aplikasi mobile. Saya pribadi yang disiplin, adaptif, dan siap berkembang
+                        melalui program magang di industri teknologi.
+                    </p>
 
                     <div class="tech-pills-container">
-                        <div class="tech-pill"><span>🎓</span> S1 Teknik Komputer UBT</div>
-                        <div class="tech-pill"><span>⚡</span> ESP32 & IoT</div>
-                        <div class="tech-pill"><span>📱</span> Flutter Mobile</div>
-                        <div class="tech-pill"><span>📚</span> LMS Moodle</div>
-                        <div class="tech-pill"><span>⚙️</span> Asisten Elektronika</div>
-                        <div class="tech-pill"><span>🔥</span> Firebase</div>
-                        <div class="tech-pill"><span>🐙</span> Git & GitHub</div>
+                        <span class="tech-pill">S1 Teknik Komputer UBT</span>
+                        <span class="tech-pill">Problem Solving</span>
+                        <span class="tech-pill">Berpikir Kritis</span>
+                        <span class="tech-pill">Cepat Belajar</span>
+                        <span class="tech-pill">Kerja Tim</span>
+                        <span class="tech-pill">Komunikasi</span>
+                        <span class="tech-pill">Manajemen Waktu</span>
+                        <span class="tech-pill">Teliti &amp; Detail</span>
+                        <span class="tech-pill">Tanggung Jawab</span>
+                        <span class="tech-pill">Kepemimpinan</span>
+                        <span class="tech-pill">Kreativitas</span>
+                        <span class="tech-pill">Inisiatif</span>
+                        <span class="tech-pill">Kolaborasi</span>
+                        <span class="tech-pill">Analitis</span>
+                        <span class="tech-pill">Konsisten</span>
+                    </div>
+                </div>
+
+                <!-- KEAHLIAN UTAMA (7 COLS) -->
+                <div class="bento-card skills-list-card">
+                    <h3>Keahlian Utama</h3>
+
+                    <div class="skill-rows">
+                        <!-- Skill 1 -->
+                        <div class="skill-row-item">
+                            <div class="skill-icon-box">
+                                <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8"
+                                    viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round"
+                                        d="M12 18h.01M8 21h8a2 2 0 002-2V5a2 2 0 00-2-2H8a2 2 0 00-2 2v14a2 2 0 002 2z" />
+                                </svg>
+                            </div>
+                            <div class="skill-row-body">
+                                <div class="skill-row-top">
+                                    <strong>Mobile &amp; Web Dev</strong>
+                                </div>
+                                <p>Membangun antarmuka aplikasi web dan mobile lintas platform yang responsif dengan
+                                    HTML, CSS, JavaScript, Flutter, serta integrasi Firebase.</p>
+                                <div class="skill-tools" aria-label="Tools yang digunakan">
+                                    <span class="skill-tool" data-app="html" role="img"
+                                        aria-label="HTML5" title="HTML5"></span>
+                                    <span class="skill-tool" data-app="css" role="img"
+                                        aria-label="CSS3" title="CSS3"></span>
+                                    <span class="skill-tool" data-app="js" role="img"
+                                        aria-label="JavaScript" title="JavaScript"></span>
+                                    <span class="skill-tool" data-app="flutter" role="img"
+                                        aria-label="Flutter" title="Flutter"></span>
+                                    <span class="skill-tool" data-app="dart" role="img"
+                                        aria-label="Dart" title="Dart"></span>
+                                    <span class="skill-tool" data-app="firebase" role="img"
+                                        aria-label="Firebase" title="Firebase"></span>
+                                    <span class="skill-tool" data-app="vscode" role="img"
+                                        aria-label="Visual Studio Code" title="Visual Studio Code"></span>
+                                    <span class="skill-tool" data-app="github" role="img"
+                                        aria-label="GitHub" title="GitHub"></span>
+                                    <span class="skill-tool" data-app="antigravity" role="img"
+                                        aria-label="Antigravity" title="Antigravity"></span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Skill 2 -->
+                        <div class="skill-row-item">
+                            <div class="skill-icon-box">
+                                <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8"
+                                    viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round"
+                                        d="M9 3v2m6-2v2M9 19v2m6-2v2M3 9h2m-2 6h2m14-6h2m-2 6h2M7 19h10a2 2 0 002-2V7a2 2 0 00-2-2H7a2 2 0 00-2 2v10a2 2 0 002 2zM9 9h6v6H9V9z" />
+                                </svg>
+                            </div>
+                            <div class="skill-row-body">
+                                <div class="skill-row-top">
+                                    <strong>Sistem IoT &amp; Embedded (ESP32 &amp; C++)</strong>
+                                </div>
+                                <p>Perancangan topologi, skematik sirkuit, dan pemrograman mikrokontroler untuk
+                                    akuisisi data sensor presisi tinggi.</p>
+                                <div class="skill-tools" aria-label="Tools yang digunakan">
+                                    <span class="skill-tool" data-app="espressif" role="img"
+                                        aria-label="ESP32 (Espressif)" title="ESP32 (Espressif)"></span>
+                                    <span class="skill-tool" data-app="cpp" role="img"
+                                        aria-label="C++" title="C++"></span>
+                                    <span class="skill-tool" data-app="arduino" role="img"
+                                        aria-label="Arduino IDE" title="Arduino IDE"></span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Skill 3 -->
+                        <div class="skill-row-item">
+                            <div class="skill-icon-box">
+                                <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8"
+                                    viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round"
+                                        d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+                                </svg>
+                            </div>
+                            <div class="skill-row-body">
+                                <div class="skill-row-top">
+                                    <strong>Pengoperasian Software Kreatif &amp; Produktivitas</strong>
+                                </div>
+                                <p>Penyusunan dokumen dan laporan kerja (Word), desain visual, penyuntingan
+                                    video, serta live streaming.</p>
+                                <div class="skill-tools" aria-label="Tools yang digunakan">
+                                    <span class="skill-tool" data-app="word" role="img"
+                                        aria-label="Microsoft Word" title="Microsoft Word"></span>
+                                    <span class="skill-tool" data-app="figma" role="img"
+                                        aria-label="Figma" title="Figma"></span>
+                                    <span class="skill-tool" data-app="pinterest" role="img"
+                                        aria-label="Pinterest" title="Pinterest"></span>
+                                    <span class="skill-tool" data-app="capcut" role="img"
+                                        aria-label="CapCut" title="CapCut"></span>
+                                    <span class="skill-tool" data-app="canva" role="img"
+                                        aria-label="Canva" title="Canva"></span>
+                                    <span class="skill-tool" data-app="obs" role="img"
+                                        aria-label="OBS Studio" title="OBS Studio"></span>
+                                </div>
+                            </div>
+                        </div>
                     </div>
                 </div>
             </div>
         </section>
 
-        <!-- FITUR 2: TIMELINE PERJALANAN & PENDIDIKAN -->
-        <section id="timeline" class="timeline-section">
-            <div class="section-heading">
-                <h2>Timeline Perjalanan</h2>
-                <p>Jejak perjalanan pendidikan, kompetisi, dan pengerjaan proyek teknologi</p>
-                <hr>
-            </div>
-
-            <div class="timeline-grid hidden">
-                <!-- Item 1 -->
-                <div class="timeline-card">
-                    <div class="timeline-card-header">
-                        <h4>S1 Teknik Komputer - UBT</h4>
-                        <span class="timeline-year-badge">2024 - Sekarang</span>
-                    </div>
-                    <p>Mahasiswa S1 Teknik Komputer Universitas Borneo Tarakan. Berpengalaman sebagai Asisten Praktikum Elektronika & kontributor LMS Moodle.</p>
+        <!-- PORTOFOLIO PROYEK & STUDI KASUS -->
+        <section id="projects" class="section-block hidden">
+            <div class="section-header with-actions">
+                <div>
+                    <span class="section-kicker">KARYA PILIHAN</span>
+                    <h2 class="section-title">Portofolio Proyek &amp; Studi Kasus</h2>
                 </div>
 
-                <!-- Item 2 -->
-                <div class="timeline-card">
-                    <div class="timeline-card-header">
-                        <h4>Juara 1 Line Follower Robot</h4>
-                        <span class="timeline-year-badge">2025</span>
-                    </div>
-                    <p>Mengembangkan robot pelacak garis berkecepatan tinggi dengan mengimplementasikan algoritma kontrol PID adaptif dan sensor TCS3200.</p>
-                </div>
-
-                <!-- Item 3 -->
-                <div class="timeline-card">
-                    <div class="timeline-card-header">
-                        <h4>Pengembangan Smart Water IoT</h4>
-                        <span class="timeline-year-badge">2025</span>
-                    </div>
-                    <p>Merancang dan mengimplementasikan node pemantau kualitas air berbasis ESP32 dengan sinkronisasi Firebase Cloud Firestore secara real-time.</p>
-                </div>
-
-                <!-- Item 4 -->
-                <div class="timeline-card">
-                    <div class="timeline-card-header">
-                        <h4>Peluncuran Aplikasi HabiTech</h4>
-                        <span class="timeline-year-badge">2026 - Sekarang</span>
-                    </div>
-                    <p>Membangun dan merilis aplikasi manajemen kebiasaan berbasis Flutter yang terintegrasi penuh dengan backend Firebase NoSQL.</p>
+                <!-- FILTER TABS -->
+                <div class="filter-tabs">
+                    <button type="button" class="filter-btn active" data-filter="all">Semua Proyek</button>
+                    <button type="button" class="filter-btn" data-filter="mobile">Mobile App</button>
+                    <button type="button" class="filter-btn" data-filter="iot">Sistem IoT</button>
+                    <button type="button" class="filter-btn" data-filter="gamedev">Game Dev</button>
+                    <button type="button" class="filter-btn" data-filter="robotics">Robotika</button>
+                    <button type="button" class="filter-btn" data-filter="embedded">Sistem Tertanam</button>
+                    <button type="button" class="filter-btn" data-filter="electronics">Elektronika</button>
                 </div>
             </div>
-        </section>
 
-        <!-- PORTOFOLIO PROYEK SECTION -->
-        <section id="projects" class="portfolio-section">
-            <div class="section-heading">
-                <h2>Portofolio Proyek</h2>
-                <p>Karya pilihan dalam pengembangan aplikasi mobile, IoT, dan robotika</p>
-                <hr>
+            <!-- FEATURED CASE STUDY BANNER (DARK SLATE GRAPHITE CARD) -->
+            <div class="bento-card case-study-dark-card" id="habitech-featured">
+                <div class="case-study-content">
+                    <span class="mono-pill dark">STUDI KASUS UNGGULAN &bull; IOT &amp; FLUTTER</span>
+                    <h3>HabiTech Mobile App Monitoring</h3>
+                    <p>
+                        Sistem monitoring otomatis habitat perindukan nyamuk berbasis mikrokontroler ESP32 dengan
+                        pembacaan sensor pH (pH-4502C) &amp; suhu air (DS18B20) yang tersinkronisasi real-time ke
+                        Firebase dan aplikasi mobile Flutter.
+                    </p>
+
+                    <div class="case-metrics-grid">
+                        <div class="case-metric-item">
+                            <strong>ESP32 + 2 Sensor</strong>
+                            <span>pH-4502C &amp; DS18B20</span>
+                        </div>
+                        <div class="case-metric-item">
+                            <strong>Real-Time Sync</strong>
+                            <span>Firebase &amp; Firestore</span>
+                        </div>
+                        <div class="case-metric-item">
+                            <strong>Cross-Platform</strong>
+                            <span>Flutter &amp; Dart UI</span>
+                        </div>
+                    </div>
+
+                    <div class="case-study-actions">
+                        <a href="project-detail.html?id=1" class="btn-light">
+                            Baca Dokumentasi Lengkap
+                            <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"
+                                viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3" />
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="case-study-visuals">
+                    <div class="case-img-frame">
+                        <img loading="lazy" src="Foto Image3.jpeg" alt="Antarmuka Aplikasi HabiTech">
+                    </div>
+                    <div class="case-img-frame">
+                        <img loading="lazy" src="Image4.jpeg" alt="Monitoring Parameter Air HabiTech">
+                    </div>
+                </div>
             </div>
 
-            <!-- FILTER TABS -->
-            <div class="filter-tabs">
-                <button class="filter-btn active" data-filter="all">Semua Proyek</button>
-                <button class="filter-btn" data-filter="mobile">Mobile App</button>
-                <button class="filter-btn" data-filter="iot">Sistem IoT</button>
-                <button class="filter-btn" data-filter="robotics">Robotika</button>
-            </div>
-
+            <!-- PROJECT CARDS GRID -->
             <div class="portfolio-grid">
-                <!-- Proyek 1 -->
-                <div class="portfolio-card hidden" data-category="mobile" data-id="1">
-                    <div class="card-image-box">
-                        <svg fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M10.5 1.5H8.25A2.25 2.25 0 006 3.75v16.5a2.25 2.25 0 002.25 2.25h7.5A2.25 2.25 0 0018 20.25V3.75a2.25 2.25 0 00-2.25-2.25H13.5m-3 0V3h3V1.5m-3 0h3m-3 18.75h3"/></svg>
-                        <span class="card-badge">Mobile App</span>
-                    </div>
-                    <h4>HabiTech Mobile App</h4>
-                    <p>Aplikasi pelacak kebiasaan berbasis Flutter dengan sinkronisasi basis data Firestore secara real-time dan notifikasi cerdas.</p>
-                    <div class="card-tags">
-                        <span class="tag-pill">Flutter</span>
-                        <span class="tag-pill">Firebase</span>
-                        <span class="tag-pill">Dart</span>
-                    </div>
-                    <div class="card-actions">
-                        <a href="#" class="btn-card-link open-modal" data-id="1">
-                            Lihat Detail
-                            <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/></svg>
-                        </a>
-                    </div>
-                </div>
-
-                <!-- Proyek 2 -->
-                <div class="portfolio-card hidden" data-category="iot" data-id="2">
-                    <div class="card-image-box">
-                        <svg fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9.75 3.104v5.714a2.25 2.25 0 01-.659 1.591L5 14.5M9.75 3.104c-.251.023-.501.05-.75.082m.75-.082a24.301 24.301 0 014.5 0m0 0v5.714c0 .597.237 1.17.659 1.591L19.8 15.3m-5.3-12.196c.251.023.501.05.75.082M19.8 15.3A2.25 2.25 0 0121 17.25v2.25C21 20.776 19.776 22 18.25 22H5.75A2.25 2.25 0 013.5 19.5v-2.25c0-.858.491-1.63 1.25-2.02l.05-.03"/></svg>
-                        <span class="card-badge">Sistem IoT</span>
-                    </div>
-                    <h4>Smart Water Quality Monitor</h4>
-                    <p>Sistem pemantauan kualitas air otomatis berbasis ESP32 dengan sensor pH, TDS, dan turbiditas yang terhubung ke cloud dashboard.</p>
-                    <div class="card-tags">
-                        <span class="tag-pill">ESP32</span>
-                        <span class="tag-pill">Sensor pH/TDS</span>
-                        <span class="tag-pill">C++</span>
-                    </div>
-                    <div class="card-actions">
-                        <a href="#" class="btn-card-link open-modal" data-id="2">
-                            Lihat Detail
-                            <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/></svg>
-                        </a>
-                    </div>
-                </div>
-
-                <!-- Proyek 3 -->
-                <div class="portfolio-card hidden" data-category="robotics" data-id="3">
-                    <div class="card-image-box">
-                        <svg fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M8.25 3v1.5M4.5 8.25H3m18 0h-1.5M4.5 12H3m18 0h-1.5m-15 3.75H3m18 0h-1.5M8.25 19.5V21M15.75 3v1.5m0 15V21m-9-1.5h10.5a2.25 2.25 0 002.25-2.25V6.75a2.25 2.25 0 00-2.25-2.25H6.75A2.25 2.25 0 004.5 6.75v10.5a2.25 2.25 0 002.25 2.25z"/></svg>
+                <!-- Proyek 2: Robotika -->
+                <article class="bento-card portfolio-card" data-category="robotics" data-id="2">
+                    <div class="card-thumb">
+                        <img loading="lazy" src="robot-track.jpg" alt="Line Follower &amp; Obstacle Robot">
                         <span class="card-badge">Robotika</span>
                     </div>
-                    <h4>Line Follower Robot PID</h4>
-                    <p>Robot pelacak garis berkecepatan tinggi dengan sistem kontrol PID adaptif dan array sensor TCS3200 untuk navigasi lintasan kompleks.</p>
-                    <div class="card-tags">
-                        <span class="tag-pill">Kontrol PID</span>
-                        <span class="tag-pill">Arduino C++</span>
-                        <span class="tag-pill">TCS3200</span>
+                    <div class="card-body">
+                        <h4>Line Follower &amp; Obstacle Robot</h4>
+                        <p>
+                            Perakitan dan pemrograman robot pelacak garis serta penghindar halangan berbasis
+                            mikrokontroler dengan array sensor IR, ultrasonik HC-SR04, driver L298N, dan catu daya
+                            Li-ion 18650.
+                        </p>
+                        <div class="card-tags">
+                            <span class="tag-pill">IR Line Sensor</span>
+                            <span class="tag-pill">HC-SR04</span>
+                            <span class="tag-pill">L298N Driver</span>
+                            <span class="tag-pill">Arduino C++</span>
+                        </div>
+                        <div class="card-actions">
+                            <button type="button" class="btn-card-link open-modal" data-id="2">
+                                Ringkasan Detail
+                                <svg width="15" height="15" fill="none" stroke="currentColor" stroke-width="2"
+                                    viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" />
+                                </svg>
+                            </button>
+                            <a href="project-detail.html?id=2" class="btn-card-doc">Dokumentasi Lengkap &rarr;</a>
+                        </div>
                     </div>
-                    <div class="card-actions">
-                        <a href="#" class="btn-card-link open-modal" data-id="3">
-                            Lihat Detail
-                            <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/></svg>
+                </article>
+
+                <!-- Proyek 3: Mini Game Dev -->
+                <article class="bento-card portfolio-card" data-category="gamedev" data-id="3">
+                    <div class="card-thumb">
+                        <img loading="lazy" src="game-preview.png" alt="2D Platformer Mini Game Processing">
+                        <span class="card-badge">Game Dev</span>
+                    </div>
+                    <div class="card-body">
+                        <h4>2D Platformer Mini Game</h4>
+                        <p>
+                            Mini game platformer 2D berbasis Processing (Java) dengan sistem level, progress bar,
+                            animasi sprite karakter, koin, rintangan musuh, serta efek audio interaktif.
+                        </p>
+                        <div class="card-tags">
+                            <span class="tag-pill">Processing 4.3</span>
+                            <span class="tag-pill">Java</span>
+                            <span class="tag-pill">processing.sound</span>
+                            <span class="tag-pill">2D Physics</span>
+                        </div>
+                        <div class="card-actions">
+                            <button type="button" class="btn-card-link open-modal" data-id="3">
+                                Ringkasan Detail
+                                <svg width="15" height="15" fill="none" stroke="currentColor" stroke-width="2"
+                                    viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" />
+                                </svg>
+                            </button>
+                            <a href="project-detail.html?id=3" class="btn-card-doc">Dokumentasi &amp; Kode &rarr;</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Proyek 4: Sistem Tertanam -->
+                <article class="bento-card portfolio-card" data-category="embedded" data-id="4">
+                    <div class="card-thumb">
+                        <img loading="lazy" src="parkir-1.jpg" alt="Sistem Slot Parkir Kendaraan">
+                        <span class="card-badge">Sistem Tertanam</span>
+                    </div>
+                    <div class="card-body">
+                        <h4>Sistem Slot Parkir Kendaraan</h4>
+                        <p>
+                            Prototipe sistem pemantauan dan kontrol palang slot parkir otomatis berbasis mikrokontroler
+                            ESP32 dengan sensor ultrasonik HC-SR04, sensor inframerah (IR), motor servo SG90, serta
+                            tampilan status pada LCD 16x2 I2C.
+                        </p>
+                        <div class="card-tags">
+                            <span class="tag-pill">ESP32</span>
+                            <span class="tag-pill">HC-SR04</span>
+                            <span class="tag-pill">IR Sensor</span>
+                            <span class="tag-pill">LCD 16x2 I2C</span>
+                        </div>
+                        <div class="card-actions">
+                            <button type="button" class="btn-card-link open-modal" data-id="4">
+                                Ringkasan Detail
+                                <svg width="15" height="15" fill="none" stroke="currentColor" stroke-width="2"
+                                    viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" />
+                                </svg>
+                            </button>
+                            <a href="project-detail.html?id=4" class="btn-card-doc">Dokumentasi Lengkap &rarr;</a>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- PENGALAMAN & KONTRIBUSI SECTION -->
+        <section id="experience" class="section-block">
+            <div class="section-header">
+                <div>
+                    <span class="section-kicker">PENGALAMAN KERJA &amp; KONTRIBUSI</span>
+                    <h2 class="section-title">Pengalaman &amp; Peran Aktif</h2>
+                </div>
+                <p class="section-subtitle">Kontribusi di laboratorium akademik serta pengelolaan sistem pembelajaran digital</p>
+            </div>
+
+            <div class="certs-tools-grid">
+                <div class="bento-card cert-card">
+                    <div class="cert-header">
+                        <div class="skill-icon-box">
+                            <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M9.75 3.104v5.714a2.25 2.25 0 01-.659 1.591L5 14.5M9.75 3.104c-.251.023-.501.05-.75.082m.75-.082a24.301 24.301 0 014.5 0m0 0v5.714c0 .597.237 1.17.659 1.591L19.8 15.3M14.25 3.104c.251.023.501.05.75.082M19.8 15.3l-1.57.393A9.065 9.065 0 0112 15a9.065 9.065 0 00-6.23-.693L5 14.5m14.8.8l1.402 1.402c1.232 1.232.65 3.318-1.067 3.611A48.309 48.309 0 0112 21c-2.773 0-5.491-.235-8.135-.687-1.718-.293-2.3-2.379-1.067-3.61L5 14.5" />
+                            </svg>
+                        </div>
+                        <div>
+                            <h4>Asisten Laboratorium Elektronika</h4>
+                            <span class="cert-issuer">Universitas Borneo Tarakan &bull; Agu 2024 &ndash; Jan 2025</span>
+                        </div>
+                    </div>
+                    <p class="cert-desc">Membimbing mahasiswa dalam praktikum Elektronika Lanjut, mengawasi perakitan serta pengujian rangkaian analog/digital, dan membantu evaluasi laporan praktikum.</p>
+                    <div class="tool-pills">
+                        <span class="tag-pill">Bimbingan Praktikum</span>
+                        <span class="tag-pill">Pengujian Sirkuit</span>
+                        <span class="tag-pill">Proteus &amp; Multimeter</span>
+                    </div>
+                    <div class="exp-gallery-strip">
+                        <a href="aslab-multisim.jpg" target="_blank" rel="noopener noreferrer" class="exp-thumb-item" title="Pengukuran Multimeter Simulasi">
+                            <img loading="lazy" src="aslab-multisim.jpg" alt="Pengukuran Multimeter-XMM1 dan XMM2">
+                        </a>
+                        <a href="aslab-laporan.jpg" target="_blank" rel="noopener noreferrer" class="exp-thumb-item" title="Laporan &amp; Analisa Perhitungan">
+                            <img loading="lazy" src="aslab-laporan.jpg" alt="Laporan dan Analisa Perhitungan Gelombang">
+                        </a>
+                        <a href="aslab-grafik.jpg" target="_blank" rel="noopener noreferrer" class="exp-thumb-item" title="Grafik Gelombang Osiloskop">
+                            <img loading="lazy" src="aslab-grafik.jpg" alt="Grafik Gelombang Kertas Milimeter">
                         </a>
                     </div>
                 </div>
 
-                <!-- Proyek 4 -->
-                <div class="portfolio-card hidden" data-category="mobile" data-id="4">
-                    <div class="card-image-box">
-                        <svg fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M20.25 6.375c0 2.278-3.694 4.125-8.25 4.125S3.75 8.653 3.75 6.375m16.5 0c0-2.278-3.694-4.125-8.25-4.125S3.75 4.097 3.75 6.375m16.5 0v11.25c0 2.278-3.694 4.125-8.25 4.125s-8.25-1.847-8.25-4.125V6.375m16.5 5.625c0 2.278-3.694 4.125-8.25 4.125s-8.25-1.847-8.25-4.125"/></svg>
-                        <span class="card-badge">Backend & Cloud</span>
+                <div class="bento-card cert-card">
+                    <div class="cert-header">
+                        <div class="skill-icon-box">
+                            <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M12 6.042A8.967 8.967 0 006 3.75c-1.052 0-2.062.18-3 .512v14.25A8.987 8.987 0 016 18c2.305 0 4.408.867 6 2.292m0-14.25a8.966 8.966 0 016-2.292c1.052 0 2.062.18 3 .512v14.25A8.987 8.987 0 0018 18c-2.305 0-4.408.867-6 2.292m0-14.25v14.25" />
+                            </svg>
+                        </div>
+                        <div>
+                            <h4>Pengelola &amp; Kontributor LMS Moodle</h4>
+                            <span class="cert-issuer">Learning Management System &bull; UBT</span>
+                        </div>
                     </div>
-                    <h4>Firebase Cloud Architecture</h4>
-                    <p>Arsitektur backend scalable menggunakan Cloud Firestore, Firebase Authentication, dan Cloud Functions untuk mendukung aplikasi IoT & Mobile.</p>
-                    <div class="card-tags">
-                        <span class="tag-pill">Firebase Auth</span>
-                        <span class="tag-pill">NoSQL</span>
-                        <span class="tag-pill">Cloud API</span>
+                    <p class="cert-desc">Berkontribusi dalam instalasi, konfigurasi, serta pengelolaan platform E-Learning berbasis LMS Moodle untuk mendukung perkuliahan dan manajemen materi digital.</p>
+                    <div class="tool-pills">
+                        <span class="tag-pill">LMS Moodle</span>
+                        <span class="tag-pill">Administrasi Sistem</span>
+                        <span class="tag-pill">E-Learning</span>
                     </div>
-                    <div class="card-actions">
-                        <a href="#" class="btn-card-link open-modal" data-id="4">
-                            Lihat Detail
-                            <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/></svg>
+                </div>
+
+                <div class="bento-card cert-card">
+                    <div class="cert-header">
+                        <div class="skill-icon-box">
+                            <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M20.25 14.15v4.25c0 1.094-.787 2.036-1.872 2.18-2.087.277-4.216.42-6.378.42s-4.291-.143-6.378-.42c-1.085-.144-1.872-1.086-1.872-2.18v-4.25m16.5 0a2.18 2.18 0 00.75-1.661V8.706c0-1.081-.768-2.015-1.837-2.175a48.114 48.114 0 00-3.413-.387m4.5 8.006c-.194.165-.42.295-.673.38A23.978 23.978 0 0112 15.75c-2.648 0-5.195-.429-7.577-1.22a2.016 2.016 0 01-.673-.38m0 0A2.18 2.18 0 013 12.489V8.706c0-1.081.768-2.015 1.837-2.175a48.111 48.111 0 013.413-.387m7.5 0V5.25A2.25 2.25 0 0013.5 3h-3a2.25 2.25 0 00-2.25 2.25v.894m7.5 0a48.667 48.667 0 00-7.5 0M12 12.75h.008v.008H12v-.008z" />
+                            </svg>
+                        </div>
+                        <div>
+                            <h4>Magang &ndash; DKISP Kota Tarakan</h4>
+                            <span class="cert-issuer">Pemkot Tarakan &bull; Des 2024 &ndash; Feb 2025</span>
+                        </div>
+                    </div>
+                    <p class="cert-desc">Praktik Kerja Lapangan di Dinas Komunikasi, Informatika, Statistik dan Persandian (DKISP), berfokus pada dukungan teknologi informasi, infrastruktur digital, serta pelaporan dan dokumentasi.</p>
+                    <div class="tool-pills">
+                        <span class="tag-pill">Teknologi Informasi</span>
+                        <span class="tag-pill">Infrastruktur Digital</span>
+                        <span class="tag-pill">Pelaporan &amp; Dokumentasi</span>
+                    </div>
+                    <div class="exp-gallery-strip cols-4">
+                        <a href="magang-1.jpg" target="_blank" rel="noopener noreferrer" class="exp-thumb-item" title="Kegiatan Sosialisasi &amp; Rapat">
+                            <img loading="lazy" src="magang-1.jpg" alt="Kegiatan Rapat dan Sosialisasi DKISP">
+                        </a>
+                        <a href="magang-2.jpg" target="_blank" rel="noopener noreferrer" class="exp-thumb-item" title="Dukungan Teknis Video Conference">
+                            <img loading="lazy" src="magang-2.jpg" alt="Dukungan Teknis Rapat Video Conference">
+                        </a>
+                        <a href="magang-3.jpg" target="_blank" rel="noopener noreferrer" class="exp-thumb-item" title="Infrastruktur Server &amp; Jaringan">
+                            <img loading="lazy" src="magang-3.jpg" alt="Ruang Server dan Rak Jaringan DKISP">
+                        </a>
+                        <a href="magang-4.jpg" target="_blank" rel="noopener noreferrer" class="exp-thumb-item" title="Diskusi &amp; Presentasi Tim">
+                            <img loading="lazy" src="magang-4.jpg" alt="Diskusi dan Presentasi Tim DKISP">
+                        </a>
+                    </div>
+                </div>
+
+                <div class="bento-card cert-card">
+                    <div class="cert-header">
+                        <div class="skill-icon-box">
+                            <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M6.827 6.175A2.31 2.31 0 015.186 7.23c-.38.054-.757.112-1.134.175C2.999 7.58 2.25 8.507 2.25 9.574V18a2.25 2.25 0 002.25 2.25h15A2.25 2.25 0 0021.75 18V9.574c0-1.067-.75-1.994-1.802-2.169a47.865 47.865 0 00-1.134-.175 2.31 2.31 0 01-1.64-1.055l-.822-1.316a2.192 2.192 0 00-1.736-1.039 48.774 48.774 0 00-5.232 0 2.192 2.192 0 00-1.736 1.039l-.821 1.316z" />
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M16.5 12.75a4.5 4.5 0 11-9 0 4.5 4.5 0 019 0zM18.75 10.5h.008v.008h-.008V10.5z" />
+                            </svg>
+                        </div>
+                        <div>
+                            <h4>KKN Sebagai PDD (Publikasi, Dekorasi &amp; Dokumentasi)</h4>
+                            <span class="cert-issuer">KKN UBT XXI Kelompok 36 &bull; Desa Bumi Rahayu</span>
+                        </div>
+                    </div>
+                    <p class="cert-desc">Bertanggung jawab dalam publikasi media sosial resmi (@kkn36__ubt), perancangan desain feeds Instagram, serta dokumentasi visual seluruh rangkaian kegiatan pengabdian masyarakat.</p>
+                    <div class="tool-pills">
+                        <span class="tag-pill">Publikasi &amp; Dokumentasi</span>
+                        <span class="tag-pill">Desain Feeds</span>
+                        <span class="tag-pill">Editing Konten</span>
+                    </div>
+                    <div class="exp-gallery-strip cols-2">
+                        <a href="kkn-feeds.jpg" target="_blank" rel="noopener noreferrer" class="exp-thumb-item" title="Desain Feeds Instagram KKN 36">
+                            <img loading="lazy" src="kkn-feeds.jpg" alt="Desain Feeds Instagram KKN 36 UBT">
+                        </a>
+                        <a href="kkn-profil.jpg" target="_blank" rel="noopener noreferrer" class="exp-thumb-item" title="Profil Media Sosial @kkn36__ubt">
+                            <img loading="lazy" src="kkn-profil.jpg" alt="Profil Instagram @kkn36__ubt">
                         </a>
                     </div>
                 </div>
             </div>
         </section>
 
-        <!-- FITUR 3: SERTIFIKAT & PENGHARGAAN -->
-        <section id="certs" class="cert-section">
-            <div class="section-heading">
-                <h2>Sertifikat & Penghargaan</h2>
-                <p>Pencapaian dan sertifikasi profesional dalam bidang teknologi</p>
-                <hr>
+        <!-- TIMELINE PERJALANAN SECTION -->
+        <section id="timeline" class="section-block hidden">
+            <div class="section-header">
+                <div>
+                    <span class="section-kicker">REKAM JEJAK</span>
+                    <h2 class="section-title">Timeline Perjalanan</h2>
+                </div>
+                <p class="section-subtitle">Pendidikan, pengalaman asisten laboratorium, magang, dan pengembangan proyek
+                </p>
             </div>
 
-            <div class="cert-grid">
-                <!-- Cert 1 -->
-                <div class="cert-card hidden">
-                    <div class="cert-header">
-                        <div class="cert-icon">
-                            <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75M21 12c0 1.268-.63 2.39-1.593 3.068a3.745 3.745 0 01-1.043 3.296 3.745 3.745 0 01-3.296 1.043A3.745 3.745 0 0112 21c-1.268 0-2.39-.63-3.068-1.593a3.746 3.746 0 01-3.296-1.043 3.745 3.745 0 01-1.043-3.296A3.745 3.745 0 013 12c0-1.268.63-2.39 1.593-3.068a3.745 3.745 0 011.043-3.296 3.746 3.746 0 013.296-1.043A3.746 3.746 0 0112 3c1.268 0 2.39.63 3.068 1.593a3.746 3.746 0 013.296 1.043 3.746 3.746 0 011.043 3.296A3.745 3.745 0 0121 12z"/></svg>
-                        </div>
-                        <div>
-                            <h4>Sertifikasi Flutter Developer</h4>
-                            <span class="cert-issuer">Google & Dicoding Academy</span>
-                        </div>
-                    </div>
-                    <p class="cert-desc">Sertifikasi profesional pengembangan aplikasi mobile lintas platform berbasis Dart & Flutter.</p>
+            <div class="timeline-grid">
+                <div class="bento-card timeline-card">
+                    <span class="timeline-year-badge">2022 &ndash; 2026</span>
+                    <h4>S1 Teknik Komputer &ndash; UBT</h4>
+                    <p>Mahasiswa S1 Teknik Komputer Universitas Borneo Tarakan. Berfokus pada pengembangan perangkat
+                        lunak, sistem IoT, dan asistensi praktikum.</p>
                 </div>
 
-                <!-- Cert 2 -->
-                <div class="cert-card hidden">
-                    <div class="cert-header">
-                        <div class="cert-icon" style="color: var(--accent-cyan); background: rgba(56, 189, 248, 0.15);">
-                            <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M16.5 18.75h-9m9 0a3 3 0 003-3V8.25a3 3 0 00-3-3h-9a3 3 0 00-3 3v7.5a3 3 0 003 3m9 0v-1.5A3.375 3.375 0 0013.5 13.5h-3a3.375 3.375 0 00-3.375 3.375v1.5"/></svg>
-                        </div>
-                        <div>
-                            <h4>ESP32 IoT Systems Specialist</h4>
-                            <span class="cert-issuer">Embedded Systems Institute</span>
-                        </div>
-                    </div>
-                    <p class="cert-desc">Sertifikasi kemampuan pemrograman mikrokontroler ESP32, sensoric, & integrasi protokol MQTT/HTTP.</p>
+                <div class="bento-card timeline-card">
+                    <span class="timeline-year-badge">Agu 2024 &ndash; Jan 2025</span>
+                    <h4>Asisten Praktikum Laboratorium</h4>
+                    <p>Bertindak sebagai Asisten Praktikum Laboratorium Elektronika untuk membimbing mahasiswa,
+                        mengawasi
+                        praktikum, serta pengujian rangkaian sirkuit.</p>
                 </div>
 
-                <!-- Cert 3 -->
-                <div class="cert-card hidden">
-                    <div class="cert-header">
-                        <div class="cert-icon" style="color: #a855f7; background: rgba(168, 85, 247, 0.15);">
-                            <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M16.5 6v.75m0 3v.75m0 3v.75m0 3V18m-9-12v.75m0 3v.75m0 3v.75m0 3V18M3 7.5h18M3 12h18M3 16.5h18"/></svg>
-                        </div>
-                        <div>
-                            <h4>Juara 1 Line Follower Robot</h4>
-                            <span class="cert-issuer">Kompetisi Robotika Nasional</span>
-                        </div>
-                    </div>
-                    <p class="cert-desc">Penghargaan robotika terbaik dalam kategori kecepatan dan presisi algoritma kontrol PID.</p>
+                <div class="bento-card timeline-card">
+                    <span class="timeline-year-badge">Des 2024 &ndash; Feb 2025</span>
+                    <h4>Pengalaman Magang &ndash; DKISP</h4>
+                    <p>Program magang di Dinas Komunikasi, Informatika, Statistik dan Persandian (DKISP), berfokus pada
+                        teknologi informasi dan infrastruktur digital.</p>
+                </div>
+
+                <div class="bento-card timeline-card">
+                    <span class="timeline-year-badge">2025 &ndash; Sekarang</span>
+                    <h4>Pengembangan HabiTech Mobile App</h4>
+                    <p>Merancang dan mengembangkan sistem monitoring perindukan nyamuk berbasis ESP32, Firebase Cloud,
+                        dan aplikasi mobile Flutter.</p>
                 </div>
             </div>
         </section>
 
-        <!-- PERANGKAT & ALAT KERJA SECTION -->
-        <section id="tools" class="tools-section">
-            <div class="section-heading">
-                <h2>Perangkat & Alat Kerja</h2>
-                <p>Kombinasi peralatan Perangkat Keras dan Perangkat Lunak yang saya gunakan untuk rekayasa sistem</p>
-                <hr>
+        <!-- SERTIFIKAT (2-COLUMN BENTO) -->
+        <section id="certs" class="section-block hidden">
+            <div class="section-header">
+                <div>
+                    <span class="section-kicker">KREDENSIAL &amp; PENCAPAIAN</span>
+                    <h2 class="section-title">Sertifikat</h2>
+                </div>
+                <p class="section-subtitle">Pencapaian profesional dan sertifikasi resmi</p>
             </div>
 
-            <div class="tools-grid">
-                <!-- Tool Card 1: Hardware & Microcontrollers -->
-                <div class="tool-card hidden">
-                    <div class="tool-card-icon">
-                        <svg width="26" height="26" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 3v2m6-2v2M9 19v2m6-2v2M3 9h2m-2 6h2m14-6h2m-2 6h2M7 19h10a2 2 0 002-2V7a2 2 0 00-2-2H7a2 2 0 00-2 2v10a2 2 0 002 2zM9 9h6v6H9V9z"/></svg>
+            <div class="certs-tools-grid">
+                    <div class="bento-card cert-card">
+                        <div class="cert-header">
+                            <div class="skill-icon-box">
+                                <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8"
+                                    viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round"
+                                        d="M4.26 10.147a60.438 60.438 0 00-.491 6.347A48.62 48.62 0 0112 20.904a48.62 48.62 0 018.232-4.41 60.46 60.46 0 00-.491-6.347m-15.482 0a50.636 50.636 0 00-2.658-.813A59.906 59.906 0 0112 3.493a59.903 59.903 0 0110.399 5.84c-.896.248-1.783.52-2.658.814m-15.482 0A50.717 50.717 0 0112 13.489a50.702 50.702 0 017.74-3.342" />
+                                </svg>
+                            </div>
+                            <div>
+                                <h4>Asisten Laboratorium Elektronika Lanjut</h4>
+                                <span class="cert-issuer">Universitas Borneo Tarakan &bull; No. 077/UN51.4.4/SRT-SD/2024</span>
+                            </div>
+                        </div>
+                        <p class="cert-desc">Sertifikat Asisten Laboratorium pada mata kuliah Elektronika Lanjut
+                            (26 Agustus 2024 &ndash; 05 Januari 2025) dalam bimbingan praktikum dan pengujian rangkaian.</p>
+                        <a href="cert-aslab.jpg" target="_blank" rel="noopener noreferrer" class="cert-thumb-link">
+                            <img loading="lazy" src="cert-aslab.jpg" alt="Sertifikat Asisten Laboratorium Elektronika Lanjut">
+                            <span>Lihat Sertifikat &#8599;</span>
+                        </a>
                     </div>
-                    <h4>Hardware & Mikrokontroler</h4>
-                    <p>Perangkat keras utama untuk perancangan sistem tertanam, akuisisi data sensorik, dan kendali otomasi.</p>
-                    <div class="tool-pills">
-                        <span class="tag-pill">ESP32 DevKit</span>
-                        <span class="tag-pill">Arduino Uno/Nano</span>
-                        <span class="tag-pill">Sensor pH & TDS</span>
-                        <span class="tag-pill">TCS3200</span>
-                        <span class="tag-pill">L298N Driver</span>
-                    </div>
-                </div>
 
-                <!-- Tool Card 2: Software & Coding Environment -->
-                <div class="tool-card hidden">
-                    <div class="tool-card-icon" style="color: var(--accent-cyan); background: rgba(56, 189, 248, 0.15);">
-                        <svg width="26" height="26" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17.25 6.75L22.5 12l-5.25 5.25m-10.5 0L1.5 12l5.25-5.25m7.5-3l-4.5 16.5"/></svg>
+                    <div class="bento-card cert-card">
+                        <div class="cert-header">
+                            <div class="skill-icon-box">
+                                <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8"
+                                    viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round"
+                                        d="M9 12.75L11.25 15 15 9.75M21 12c0 1.268-.63 2.39-1.593 3.068a3.745 3.745 0 01-1.043 3.296 3.745 3.745 0 01-3.296 1.043A3.745 3.745 0 0112 21c-1.268 0-2.39-.63-3.068-1.593a3.746 3.746 0 01-3.296-1.043 3.745 3.745 0 01-1.043-3.296A3.745 3.745 0 013 12c0-1.268.63-2.39 1.593-3.068a3.745 3.745 0 011.043-3.296 3.746 3.746 0 013.296-1.043A3.746 3.746 0 0112 3c1.268 0 2.39.63 3.068 1.593a3.746 3.746 0 013.296 1.043 3.746 3.746 0 011.043 3.296A3.745 3.745 0 0121 12z" />
+                                </svg>
+                            </div>
+                            <div>
+                                <h4>Sertifikat Magang DKISP</h4>
+                                <span class="cert-issuer">Pemkot Tarakan &bull; No. 500.12/33/DKISP</span>
+                            </div>
+                        </div>
+                        <p class="cert-desc">Praktik Kerja Lapangan pada Dinas Komunikasi, Informatika, Statistik dan
+                            Persandian Kota Tarakan (23 Desember 2024 &ndash; 02 Februari 2025).</p>
+                        <a href="cert-dkisp.jpg" target="_blank" rel="noopener noreferrer" class="cert-thumb-link">
+                            <img loading="lazy" src="cert-dkisp.jpg" alt="Sertifikat Magang DKISP Kota Tarakan">
+                            <span>Lihat Sertifikat &#8599;</span>
+                        </a>
                     </div>
-                    <h4>Lingkungan Pengodean (IDE)</h4>
-                    <p>Lingkungan pengkodean dan alat bantu pembuatan aplikasi mobile serta pemrograman mikrokontroler.</p>
-                    <div class="tool-pills">
-                        <span class="tag-pill">VS Code</span>
-                        <span class="tag-pill">Android Studio</span>
-                        <span class="tag-pill">Arduino IDE</span>
-                        <span class="tag-pill">Flutter SDK</span>
-                        <span class="tag-pill">Git & GitHub</span>
-                    </div>
-                </div>
-
-                <!-- Tool Card 3: Cloud & Testing Platform -->
-                <div class="tool-card hidden">
-                    <div class="tool-card-icon" style="color: #a855f7; background: rgba(168, 85, 247, 0.15);">
-                        <svg width="26" height="26" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 21a9 9 0 100-18 9 9 0 000 18zM12 7.5a4.5 4.5 0 100 9 4.5 4.5 0 000-9z"/></svg>
-                    </div>
-                    <h4>Cloud & Pengujian API</h4>
-                    <p>Infrastruktur basis data terdistribusi dan alat pengujian protokol komunikasi IoT.</p>
-                    <div class="tool-pills">
-                        <span class="tag-pill">Google Firebase</span>
-                        <span class="tag-pill">Cloud Firestore</span>
-                        <span class="tag-pill">MQTT Broker</span>
-                        <span class="tag-pill">Postman API</span>
-                        <span class="tag-pill">NoSQL Architecture</span>
-                    </div>
-                </div>
             </div>
         </section>
 
-        <!-- CONTACT SECTION -->
-        <section id="contact" class="cta-section hidden">
-            <div class="contact-wrapper">
-                <div class="contact-info">
-                    <h2>Ada proyek sistem atau aplikasi yang ingin diwujudkan?</h2>
-                    <p>Saya siap berdiskusi mengenai proyek IoT, aplikasi mobile, atau solusi robotika yang Anda butuhkan.</p>
-                    
+        <!-- GALERI DOKUMENTASI VISUAL -->
+        <section class="section-block hidden">
+            <div class="section-header">
+                <div>
+                    <span class="section-kicker">DOKUMENTASI VISUAL</span>
+                    <h2 class="section-title">Cuplikan Antarmuka &amp; Prototipe</h2>
+                </div>
+                <p class="section-subtitle">Klik kartu untuk melihat detail dokumentasi proyek terkait</p>
+            </div>
+
+            <div class="gallery-strip">
+                <a href="project-detail.html?id=1" class="bento-card gallery-item">
+                    <img loading="lazy" src="Foto Image3.jpeg" alt="Hardware IoT HabiTech">
+                    <div class="gallery-caption">
+                        <strong>Hardware IoT</strong>
+                        <span>ESP32 &amp; Sensor</span>
+                    </div>
+                </a>
+                <a href="project-detail.html?id=1" class="bento-card gallery-item">
+                    <img loading="lazy" src="Image4.jpeg" alt="UI HabiTech">
+                    <div class="gallery-caption">
+                        <strong>UI HabiTech</strong>
+                        <span>Flutter App</span>
+                    </div>
+                </a>
+                <a href="project-detail.html?id=2" class="bento-card gallery-item">
+                    <img loading="lazy" src="robot-track.jpg" alt="Line Follower Robot di Lintasan">
+                    <div class="gallery-caption">
+                        <strong>Robotika</strong>
+                        <span>Line Follower</span>
+                    </div>
+                </a>
+                <a href="project-detail.html?id=3" class="bento-card gallery-item">
+                    <img loading="lazy" src="game-preview.png" alt="2D Platformer Mini Game">
+                    <div class="gallery-caption">
+                        <strong>2D Platformer</strong>
+                        <span>Game Dev</span>
+                    </div>
+                </a>
+                <a href="project-detail.html?id=3" class="bento-card gallery-item">
+                    <img loading="lazy" src="game-gameover.png" alt="Game Over Screen Mini Game">
+                    <div class="gallery-caption">
+                        <strong>Game State</strong>
+                        <span>Processing Java</span>
+                    </div>
+                </a>
+            </div>
+        </section>
+
+        <!-- KONTAK SECTION -->
+        <section id="contact" class="section-block hidden">
+            <div class="section-header">
+                <div>
+                    <span class="section-kicker">MARI TERHUBUNG</span>
+                    <h2 class="section-title">Diskusi Proyek atau Peluang Magang</h2>
+                </div>
+                <p class="section-subtitle">Terbuka untuk kolaborasi sistem IoT, aplikasi Flutter, dan magang industri
+                </p>
+            </div>
+
+            <div class="contact-bento-grid">
+                <div class="bento-card contact-info-card">
+                    <h3>Hubungi Langsung</h3>
+                    <p>
+                        Jika Anda memiliki kebutuhan pengembangan sistem IoT, aplikasi mobile Flutter, atau kesempatan
+                        magang di bidang teknologi, silakan hubungi melalui kanal berikut.
+                    </p>
+
                     <div class="contact-methods">
-                        <a href="mailto:fauzi@contohemail.com" class="contact-method-item">
-                            <div class="method-icon">
-                                <svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M21.75 6.75v10.5a2.25 2.25 0 01-2.25 2.25h-15a2.25 2.25 0 01-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0019.5 4.5h-15a2.25 2.25 0 00-2.25 2.25m19.5 0v.243a2.25 2.25 0 01-1.07 1.916l-7.5 4.615a2.25 2.25 0 01-2.36 0L3.32 8.91a2.25 2.25 0 01-1.07-1.916V6.75"/></svg>
+                        <a href="mailto:fauzidwiarifnugrh@gmail.com" class="contact-method-item">
+                            <div class="skill-icon-box">
+                                <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8"
+                                    viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round"
+                                        d="M21.75 6.75v10.5a2.25 2.25 0 01-2.25 2.25h-15a2.25 2.25 0 01-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0019.5 4.5h-15a2.25 2.25 0 00-2.25 2.25m19.5 0v.243a2.25 2.25 0 01-1.07 1.916l-7.5 4.615a2.25 2.25 0 01-2.36 0L3.32 8.91a2.25 2.25 0 01-1.07-1.916V6.75" />
+                                </svg>
                             </div>
                             <div class="method-text">
-                                <strong>Kirim Email Direct</strong>
-                                <span>fauzi@contohemail.com</span>
+                                <strong>Email Direct</strong>
+                                <span>fauzidwiarifnugrh@gmail.com</span>
                             </div>
                         </a>
 
-                        <a href="https://wa.me/6281234567890?text=Halo%20Fauzi,%20saya%20tertarik%20berdiskusi%20mengenai%20proyek%20Anda" target="_blank" class="contact-method-item">
-                            <div class="method-icon" style="color: #22c55e; background: rgba(34, 197, 94, 0.15);">
-                                <svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 002.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-2.828-1.41-5.187-3.768-6.598-6.597l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 00-1.091-.852H4.5A2.25 2.25 0 002.25 4.5v2.25z"/></svg>
+                        <a href="https://wa.me/6282253591316?text=Halo%20Fauzi,%20saya%20tertarik%20berdiskusi%20mengenai%20proyek%20Anda"
+                            target="_blank" rel="noopener noreferrer" class="contact-method-item">
+                            <div class="skill-icon-box">
+                                <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8"
+                                    viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round"
+                                        d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 002.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-2.828-1.41-5.187-3.768-6.598-6.597l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 00-1.091-.852H4.5A2.25 2.25 0 002.25 4.5v2.25z" />
+                                </svg>
                             </div>
                             <div class="method-text">
                                 <strong>WhatsApp Direct</strong>
-                                <span>+62 812-3456-7890</span>
+                                <span>+62 822-5359-1316</span>
                             </div>
                         </a>
                     </div>
                 </div>
 
-                <!-- FORM KONTAK -->
-                <form class="contact-form" id="contact-form">
-                    <div class="form-group">
-                        <label for="name">Nama Lengkap</label>
-                        <input type="text" id="name" class="form-control" placeholder="Masukkan nama Anda..." required>
-                    </div>
-                    <div class="form-group">
-                        <label for="email">Alamat Email</label>
-                        <input type="email" id="email" class="form-control" placeholder="nama@email.com..." required>
-                    </div>
-                    <div class="form-group">
-                        <label for="message">Pesan Anda</label>
-                        <textarea id="message" class="form-control" placeholder="Tuliskan ide atau pertanyaan proyek Anda..." required></textarea>
-                    </div>
-                    <button type="submit" class="btn-primary" style="width: 100%; justify-content: center;">
-                        Kirim Pesan Sekarang
-                        <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 12L3 21l18-9L3 3l3 9zm0 0h75"/></svg>
-                    </button>
-                </form>
+                <div class="bento-card contact-form-card">
+                    <form class="contact-form" id="contact-form">
+                        <div class="form-group">
+                            <label for="name">Nama Lengkap</label>
+                            <input type="text" id="name" name="name" class="form-control" placeholder="Masukkan nama Anda..."
+                                required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Alamat Email</label>
+                            <input type="email" id="email" name="email" class="form-control" placeholder="nama@email.com" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Pesan Anda</label>
+                            <textarea id="message" name="message" class="form-control"
+                                placeholder="Tuliskan ide, kebutuhan proyek, atau informasi magang..."
+                                required></textarea>
+                        </div>
+                        <button type="submit" class="btn-primary full-width">
+                            Kirim Pesan Sekarang
+                            <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"
+                                viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round"
+                                    d="M6 12L3 21l18-9L3 3l3 9zm0 0h75" />
+                            </svg>
+                        </button>
+                    </form>
+                </div>
             </div>
         </section>
+
     </main>
 
     <!-- FOOTER -->
     <footer class="main-footer">
-        <div class="footer-content">
+        <div class="footer-inner">
             <div class="footer-left">
-                <h3>FAUZI DWI ARIF N.</h3>
-                <p class="copyright">© 2026 Fauzi Dwi Arif Nugroho. All Rights Reserved.</p>
+                <strong>Fadannn</strong>
+                <span>&copy; 2026 Fauzi Dwi Arif Nugroho. All Rights Reserved.</span>
             </div>
-            
+
             <div class="social-links">
-                <a href="https://github.com" target="_blank" class="social-icon" aria-label="GitHub">
-                    <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+                <a href="https://github.com/Fadann/Portofolio" target="_blank" rel="noopener noreferrer" class="icon-circle-btn"
+                    aria-label="GitHub">
+                    <svg width="17" height="17" fill="currentColor" viewBox="0 0 24 24">
+                        <path
+                            d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z" />
+                    </svg>
                 </a>
-                <a href="https://linkedin.com" target="_blank" class="social-icon" aria-label="LinkedIn">
-                    <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
+                <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="icon-circle-btn" aria-label="LinkedIn">
+                    <svg width="16" height="16" fill="currentColor" viewBox="0 0 24 24">
+                        <path
+                            d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z" />
+                    </svg>
                 </a>
-                <a href="mailto:fauzi@contohemail.com" class="social-icon" aria-label="Email">
-                    <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24"><path d="M0 3v18h24v-18h-24zm6.623 7.929l-4.623 5.712v-9.458l4.623 3.746zm-4.141-5.929h19.035l-9.517 7.713-9.518-7.713zm5.694 4.618l3.824 3.098 3.824-3.098 4.623 5.712h-16.894l4.623-5.712zm13.324 3.535l4.623-3.746v9.458l-4.623-5.712z"/></svg>
+                <a href="mailto:fauzidwiarifnugrh@gmail.com" class="icon-circle-btn" aria-label="Email">
+                    <svg width="16" height="16" fill="currentColor" viewBox="0 0 24 24">
+                        <path
+                            d="M0 3v18h24v-18h-24zm6.623 7.929l-4.623 5.712v-9.458l4.623 3.746zm-4.141-5.929h19.035l-9.517 7.713-9.518-7.713zm5.694 4.618l3.824 3.098 3.824-3.098 4.623 5.712h-16.894l4.623-5.712zm13.324 3.535l4.623-3.746v9.458l-4.623-5.712z" />
+                    </svg>
                 </a>
             </div>
         </div>
     </footer>
 
-    <!-- FITUR 5: FLOATING WHATSAPP CHAT BUBBLE -->
-    <a href="https://wa.me/6281234567890?text=Halo%20Fauzi,%20saya%20tertarik%20berdiskusi%20mengenai%20proyek%20Anda" target="_blank" id="whatsapp-bubble" aria-label="Chat WhatsApp">
-        <svg width="28" height="28" fill="currentColor" viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/></svg>
+    <!-- FLOATING WHATSAPP CHAT BUBBLE -->
+    <a href="https://wa.me/6282253591316?text=Halo%20Fauzi,%20saya%20tertarik%20berdiskusi%20mengenai%20proyek%20Anda"
+        target="_blank" rel="noopener noreferrer" id="whatsapp-bubble" aria-label="Chat WhatsApp">
+        <svg width="24" height="24" fill="currentColor" viewBox="0 0 24 24">
+            <path
+                d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z" />
+        </svg>
     </a>
 
     <!-- BACK TO TOP BUTTON -->
     <div id="back-to-top" aria-label="Kembali ke atas">
-        <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 15.75l7.5-7.5 7.5 7.5"/></svg>
+        <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4.5 15.75l7.5-7.5 7.5 7.5" />
+        </svg>
     </div>
 
     <!-- TOAST NOTIFICATION -->
     <div id="toast">
-        <svg width="20" height="20" fill="none" stroke="#22c55e" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.75l6 6 9-13.5"/></svg>
+        <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.75l6 6 9-13.5" />
+        </svg>
         <span id="toast-message">Pesan Anda berhasil terkirim!</span>
     </div>
 
     <!-- PROJECT MODAL DETAIL -->
     <div class="modal-overlay" id="project-modal">
         <div class="modal-content">
-            <button class="modal-close" id="modal-close">&times;</button>
-            <h3 id="modal-title" style="font-size: 1.6rem; font-weight: 800; margin-bottom: 8px; color: var(--accent-amber);"></h3>
-            <p id="modal-category" style="font-size: 0.85rem; color: var(--accent-cyan); font-weight: 700; text-transform: uppercase; margin-bottom: 16px;"></p>
-            
-            <p id="modal-description" style="line-height: 1.7; color: var(--text-secondary); margin-bottom: 20px;"></p>
+            <button type="button" class="modal-close" id="modal-close" aria-label="Tutup">&times;</button>
+            <p id="modal-category" class="modal-category-label"></p>
+            <h3 id="modal-title" class="modal-title-heading"></h3>
 
-            <div class="modal-section-title">🛠️ Perangkat, Hardware & Software yang Digunakan:</div>
+            <p id="modal-description" class="modal-desc-text"></p>
+
+            <div class="modal-section-title">Perangkat, Hardware &amp; Software yang Digunakan:</div>
             <div class="modal-tech-grid" id="modal-tech-grid"></div>
 
-            <div class="modal-section-title">⚡ Fitur Utama Proyek:</div>
-            <ul id="modal-features" style="list-style: none; margin-bottom: 20px; font-size: 0.9rem; color: var(--text-secondary);"></ul>
+            <div class="modal-section-title">Fitur Utama Proyek:</div>
+            <ul id="modal-features" class="modal-features-list"></ul>
 
-            <div class="modal-section-title" style="margin-top: 15px;">🏷️ Tag Teknologi:</div>
-            <div id="modal-tags" style="display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 25px;"></div>
+            <div class="modal-section-title">Tag Teknologi:</div>
+            <div id="modal-tags" class="modal-tags-wrap"></div>
 
-            <a href="#" id="modal-link" target="_blank" class="btn-primary" style="display: inline-flex;">Lihat Repositori GitHub / Live Demo</a>
+            <div class="modal-actions-wrapper">
+                <a href="#" id="modal-doc-btn" class="btn-primary">
+                    <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round"
+                            d="M19.5 14.25v-2.625a3.375 3.375 0 00-3.375-3.375h-1.5A1.125 1.125 0 0113.5 7.125v-1.5a3.375 3.375 0 00-3.375-3.375H8.25m0 12.75h7.5m-7.5 3H12M10.5 2.25H5.625c-.621 0-1.125.504-1.125 1.125v17.25c0 .621.504 1.125 1.125 1.125h12.75c.621 0 1.125-.504 1.125-1.125V11.25a9 9 0 00-9-9z" />
+                    </svg>
+                    Lihat Dokumentasi Lengkap
+                </a>
+            </div>
         </div>
     </div>
 
-    <script src="script.js"></script>
+    <script src="script.js?v=22"></script>
 </body>
+
 </html>

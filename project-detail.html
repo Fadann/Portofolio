@@ -1,0 +1,183 @@
+﻿<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title id="page-title">Dokumentasi Proyek | Fauzi Dwi Arif N.</title>
+    <meta name="description" content="Dokumentasi teknis proyek portofolio Fauzi Dwi Arif Nugroho.">
+    <link rel="stylesheet" href="1.css?v=23">
+</head>
+
+<body>
+
+    <div id="scroll-progress"></div>
+
+    <!-- NAVBAR DOKUMENTASI -->
+    <header class="site-header" id="navbar">
+        <div class="header-inner">
+            <div class="nav-brand-group">
+                <a href="index.html" class="logo">Fadannn</a>
+            </div>
+            <div class="nav-right-container">
+                <a href="index.html#projects" class="btn-secondary">
+                    <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M10.5 19.5L3 12m0 0l7.5-7.5M3 12h18" />
+                    </svg>
+                    Kembali ke Portofolio
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- KONTEN UTAMA DOKUMENTASI -->
+    <main class="page-container doc-main-wrapper">
+
+        <!-- HEADER PROYEK -->
+        <header class="bento-card doc-header">
+            <div class="doc-breadcrumb">
+                <a href="index.html">Portofolio</a> &nbsp;/&nbsp;
+                <a href="index.html#projects">Proyek</a> &nbsp;/&nbsp;
+                <span id="doc-breadcrumb-title">Detail Proyek</span>
+            </div>
+            <div class="doc-header-content">
+                <span class="mono-pill" id="doc-category">Mobile Application</span>
+                <h1 id="doc-title" class="doc-main-title">Habitech Mobile App Monitoring</h1>
+                <p id="doc-short-desc" class="doc-subtitle">
+                    Aplikasi monitoring berbasis Flutter dengan sinkronisasi basis data Firebase real-time.
+                </p>
+            </div>
+        </header>
+
+        <!-- LAYOUT DUA KOLOM BENTO -->
+        <div class="doc-layout-grid">
+
+            <!-- KOLOM UTAMA: DOKUMENTASI TEKNIS -->
+            <article class="doc-content-area">
+
+                <!-- CAROUSEL SLIDER -->
+                <div class="bento-card carousel-card" id="doc-media-box">
+                    <button type="button" class="carousel-btn prev-btn" id="carousel-prev"
+                        aria-label="Gambar Sebelumnya">&lsaquo;</button>
+                    <div class="carousel-image-container" id="carousel-image-container">
+                        <img id="carousel-img" src="" alt="Visual Tampilan Proyek" class="carousel-img" />
+                    </div>
+                    <div class="carousel-empty" id="carousel-empty" style="display: none;">
+                        <svg width="48" height="48" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round"
+                                d="M8.25 3v1.5M4.5 8.25H3m18 0h-1.5M4.5 12H3m18 0h-1.5m-15 3.75H3m18 0h-1.5M8.25 19.5V21M15.75 3v1.5m0 15V21m-9-1.5h10.5a2.25 2.25 0 002.25-2.25V6.75a2.25 2.25 0 00-2.25-2.25H6.75A2.25 2.25 0 004.5 6.75v10.5a2.25 2.25 0 002.25 2.25z" />
+                        </svg>
+                        <span>Dokumentasi visual perangkat keras &amp; skematik PID</span>
+                    </div>
+                    <button type="button" class="carousel-btn next-btn" id="carousel-next"
+                        aria-label="Gambar Selanjutnya">&rsaquo;</button>
+                    <div class="carousel-indicator" id="carousel-indicator">Gambar 1 dari 2</div>
+                </div>
+
+                <!-- DESKRIPSI LENGKAP -->
+                <section class="bento-card doc-section">
+                    <h2>Deskripsi &amp; Latar Belakang Proyek</h2>
+                    <div class="doc-text" id="doc-full-description">
+                        <p>Memuat deskripsi proyek...</p>
+                    </div>
+                </section>
+
+                <!-- FITUR UNGGULAN -->
+                <section class="bento-card doc-section">
+                    <h2>Fitur Utama &amp; Kemampuan Sistem</h2>
+                    <ul class="doc-feature-list" id="doc-features-list">
+                        <!-- Fitur diisi otomatis via JS -->
+                    </ul>
+                </section>
+
+                <!-- ARSITEKTUR ALUR DATA -->
+                <section class="bento-card doc-section">
+                    <h2>Arsitektur Sistem &amp; Integrasi Tech Stack</h2>
+                    <div class="doc-architecture-card">
+                        <p>Arsitektur proyek disusun modular untuk memastikan skalabilitas, pembacaan sensor
+                            real-time, serta kemudahan pemeliharaan sistem dalam jangka panjang.</p>
+                        <div class="doc-tech-tags" id="doc-tags-container">
+                            <!-- Tags diisi via JS -->
+                        </div>
+                    </div>
+                </section>
+
+                <!-- SOURCE CODE TAMPIL LANGSUNG (KHUSUS PROYEK DENGAN KODE) -->
+                <section class="bento-card doc-section doc-code-section" id="doc-code-section" style="display: none;">
+                    <div class="doc-code-header">
+                        <div>
+                            <h2>Source Code Proyek</h2>
+                            <span class="mono-pill" id="doc-code-filename">pas.java</span>
+                        </div>
+                        <button type="button" class="btn-secondary btn-copy-code" id="copy-code-btn">
+                            <svg width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round"
+                                    d="M15.666 3.888A2.25 2.25 0 0013.5 2.25h-3c-1.03 0-1.9.693-2.166 1.638m7.332 0c.055.194.084.4.084.612v0a.75.75 0 01-.75.75H9a.75.75 0 01-.75-.75v0c0-.212.03-.418.084-.612m7.332 0c.646.049 1.288.11 1.927.184 1.1.128 1.907 1.077 1.907 2.185V19.5a2.25 2.25 0 01-2.25 2.25H6.75A2.25 2.25 0 014.5 19.5V6.257c0-1.108.806-2.057 1.907-2.185a48.208 48.208 0 011.927-.184" />
+                            </svg>
+                            Salin Kode
+                        </button>
+                    </div>
+                    <pre class="code-viewer-pre"><code id="doc-code-block"></code></pre>
+                </section>
+
+                <!-- ACTION BUTTONS -->
+                <div class="doc-actions">
+                    <a href="index.html#projects" class="btn-secondary">
+                        Kembali ke Portofolio
+                    </a>
+                </div>
+
+            </article>
+
+            <!-- KOLOM SIDEBAR: SPESIFIKASI DOKUMENTASI -->
+            <aside class="doc-sidebar">
+
+                <div class="bento-card doc-spec-card">
+                    <h3>Spesifikasi Perangkat Keras</h3>
+                    <ul id="doc-hardware-list" class="doc-spec-list">
+                        <!-- Injected via JS -->
+                    </ul>
+                </div>
+
+                <div class="bento-card doc-spec-card">
+                    <h3>Software &amp; Cloud Technologies</h3>
+                    <ul id="doc-software-list" class="doc-spec-list">
+                        <!-- Injected via JS -->
+                    </ul>
+                </div>
+
+                <div class="bento-card doc-spec-card doc-info-box">
+                    <h3>Informasi Proyek</h3>
+                    <div class="doc-info-item">
+                        <span class="info-label">Kategori</span>
+                        <span class="info-value" id="doc-info-category">Mobile App</span>
+                    </div>
+                    <div class="doc-info-item">
+                        <span class="info-label">Status</span>
+                        <span class="info-value active-status">Selesai / Terpublikasi</span>
+                    </div>
+                    <div class="doc-info-item">
+                        <span class="info-label">Lisensi Code</span>
+                        <span class="info-value">Open Source</span>
+                    </div>
+                </div>
+
+            </aside>
+
+        </div>
+    </main>
+
+    <!-- FOOTER DOKUMENTASI -->
+    <footer class="main-footer">
+        <div class="footer-inner">
+            <div class="footer-left">
+                <strong>Fadannn</strong>
+                <span>&copy; 2026 Fauzi Dwi Arif Nugroho. All Rights Reserved.</span>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js?v=22"></script>
+</body>
+
+</html>
