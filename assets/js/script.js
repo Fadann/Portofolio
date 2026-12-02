@@ -322,7 +322,7 @@ const kataKunci = [
                 "Arsitektur IoT berbasis ESP32, Firebase, dan Flutter"
             ],
             tags: ["ESP32", "Flutter", "Firebase", "Arduino C++", "Dart", "Sensor pH & DS18B20"],
-            images: ["Foto Image3.jpeg", "Image4.jpeg", "Image5.jpeg", "Foto image1.png", "Foto Image2.png"],
+            images: ["assets/images/Foto Image3.jpeg", "assets/images/Image4.jpeg", "assets/images/Image5.jpeg", "assets/images/Foto image1.png", "assets/images/Foto Image2.png"],
             link: "https://github.com/Fadann/Portofolio",
             fullDescription: "Penyakit yang ditularkan oleh nyamuk masih menjadi salah satu permasalahan kesehatan di Indonesia, sementara proses pemantauan habitat perindukan umumnya masih dilakukan secara manual dan berkala. Proyek ini dikembangkan sebagai solusi monitoring berbasis IoT yang mampu mengukur parameter suhu dan pH air secara otomatis menggunakan ESP32, mengirimkan data ke Firebase secara real-time, serta menyajikan hasil monitoring melalui aplikasi mobile Flutter untuk membantu proses identifikasi kondisi lingkungan yang berpotensi menjadi tempat berkembang biaknya nyamuk."
         },
@@ -352,7 +352,7 @@ const kataKunci = [
                 "Pengujian performa dan tuning langsung pada lintasan uji Teknik Komputer UBT"
             ],
             tags: ["IR Line Sensor", "HC-SR04", "L298N Driver", "Arduino C++", "Buck Converter"],
-            images: ["robot-track.jpg", "robot-chassis.jpg", "robot-build.jpg"],
+            images: ["assets/images/robot-track.jpg", "assets/images/robot-chassis.jpg", "assets/images/robot-build.jpg"],
             link: "https://github.com/Fadann/Portofolio",
             fullDescription: "Proyek robotika ini mencakup perancangan mekanik, pengkabelan elektronika, hingga pemrograman mikrokontroler untuk robot pelacak garis dan penghindar halangan. Sistem menggabungkan sensor garis inframerah dan sensor ultrasonik HC-SR04 yang terhubung ke sensor shield, menggerakkan empat motor DC gearbox melalui driver L298N dengan suplai daya baterai Li-ion 18650 yang diregulasi, serta diuji langsung pada lintasan uji laboratorium."
         },
@@ -381,7 +381,7 @@ const kataKunci = [
                 "Integrasi modul ekspansi ESP32 untuk kestabilan distribusi daya sensor dan aktuator"
             ],
             tags: ["ESP32", "HC-SR04", "IR Sensor", "Servo SG90", "LCD 16x2 I2C", "Arduino C++"],
-            images: ["parkir-1.jpg", "parkir-2.jpg", "parkir-3.jpg"],
+            images: ["assets/images/parkir-1.jpg", "assets/images/parkir-2.jpg", "assets/images/parkir-3.jpg"],
             link: "https://github.com/Fadann/Portofolio",
             fullDescription: "Proyek sistem tertanam ini dirancang untuk memantau ketersediaan kapasitas area parkir sekaligus mengotomatiskan akses palang pintu kendaraan. Mikrokontroler ESP32 membaca sinyal dari sensor inframerah (IR) dan sensor ultrasonik HC-SR04 untuk mendeteksi keberadaan kendaraan, menggerakkan motor servo SG90 sebagai palang masuk/keluar, serta menampilkan jumlah kapasitas secara langsung melalui modul LCD 16x2 berbasis komunikasi I2C."
         },
@@ -410,7 +410,7 @@ const kataKunci = [
                 "Pengujian karakteristik komponen pasif dan aktif pada rangkaian analog"
             ],
             tags: ["Proteus", "Multimeter", "Elektronika Analog", "Laporan Praktikum", "Pengukuran"],
-            images: ["aslab-multisim.jpg", "aslab-laporan.jpg", "aslab-grafik.jpg", "lab-1.jpg", "lab-2.jpg", "lab-3.jpg", "lab-4.jpg", "lab-5.jpg", "cert-aslab.jpg"],
+            images: ["assets/images/aslab-multisim.jpg", "assets/images/aslab-laporan.jpg", "assets/images/aslab-grafik.jpg", "lab-1.jpg", "lab-2.jpg", "lab-3.jpg", "lab-4.jpg", "lab-5.jpg", "assets/images/cert-aslab.jpg"],
             link: "https://github.com/Fadann/Portofolio",
             fullDescription: "Sebagai Asisten Laboratorium Elektronika Lanjut di Program Studi Teknik Komputer Universitas Borneo Tarakan (26 Agustus 2024 – 05 Januari 2025), bertanggung jawab mendampingi mahasiswa selama praktikum, memverifikasi rangkaian melalui simulasi Proteus, melakukan pengukuran tegangan dan arus dengan multimeter digital, serta menyusun dan mengevaluasi laporan hasil praktikum."
         },
@@ -434,7 +434,7 @@ const kataKunci = [
                 "Efek suara interaktif (Game Start, Jump, Victory, dan Game Over)"
             ],
             tags: ["Processing 4.3", "Java", "processing.sound", "2D Physics", "Game Dev"],
-            images: ["game-preview.png", "game-gameover.png", "game-assets.png", "game-code.png"],
+            images: ["assets/images/game-preview.png", "assets/images/game-gameover.png", "assets/images/game-assets.png", "assets/images/game-code.png"],
             link: "https://github.com/Fadann/Portofolio",
             fullDescription: "Proyek mini game platformer 2D ini dibangun menggunakan Processing 4.3.2 (Java) untuk mengeksplorasi logika game loop, deteksi tabrakan (collision detection), simulasi fisika gravitasi dan lompatan, manajemen state permainan, serta integrasi aset sprite PNG dan efek suara MP3 melalui library processing.sound.*.",
             codeFile: "pas.java — Processing 4.3.2 (v13.8)",

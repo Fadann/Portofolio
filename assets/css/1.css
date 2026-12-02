@@ -772,75 +772,75 @@ a {
 }
 
 .skill-tool[data-app="word"] {
-    --tool-icon: url("icons/word.svg");
+    --tool-icon: url("../icons/word.svg");
 }
 
 .skill-tool[data-app="capcut"] {
-    --tool-icon: url("icons/capcut.svg");
+    --tool-icon: url("../icons/capcut.svg");
 }
 
 .skill-tool[data-app="canva"] {
-    --tool-icon: url("icons/canva.svg");
+    --tool-icon: url("../icons/canva.svg");
 }
 
 .skill-tool[data-app="obs"] {
-    --tool-icon: url("icons/obs.svg");
+    --tool-icon: url("../icons/obs.svg");
 }
 
 .skill-tool[data-app="flutter"] {
-    --tool-icon: url("icons/flutter.svg");
+    --tool-icon: url("../icons/flutter.svg");
 }
 
 .skill-tool[data-app="dart"] {
-    --tool-icon: url("icons/dart.svg");
+    --tool-icon: url("../icons/dart.svg");
 }
 
 .skill-tool[data-app="firebase"] {
-    --tool-icon: url("icons/firebase.svg");
+    --tool-icon: url("../icons/firebase.svg");
 }
 
 .skill-tool[data-app="vscode"] {
-    --tool-icon: url("icons/vscode.svg");
+    --tool-icon: url("../icons/vscode.svg");
 }
 
 .skill-tool[data-app="antigravity"] {
-    --tool-icon: url("icons/antigravity.svg");
+    --tool-icon: url("../icons/antigravity.svg");
 }
 
 .skill-tool[data-app="espressif"] {
-    --tool-icon: url("icons/espressif.svg");
+    --tool-icon: url("../icons/espressif.svg");
 }
 
 .skill-tool[data-app="cpp"] {
-    --tool-icon: url("icons/cpp.svg");
+    --tool-icon: url("../icons/cpp.svg");
 }
 
 .skill-tool[data-app="arduino"] {
-    --tool-icon: url("icons/arduino.svg");
+    --tool-icon: url("../icons/arduino.svg");
 }
 
 .skill-tool[data-app="figma"] {
-    --tool-icon: url("icons/figma.svg");
+    --tool-icon: url("../icons/figma.svg");
 }
 
 .skill-tool[data-app="pinterest"] {
-    --tool-icon: url("icons/pinterest.svg");
+    --tool-icon: url("../icons/pinterest.svg");
 }
 
 .skill-tool[data-app="html"] {
-    --tool-icon: url("icons/html.svg");
+    --tool-icon: url("../icons/html.svg");
 }
 
 .skill-tool[data-app="css"] {
-    --tool-icon: url("icons/css.svg");
+    --tool-icon: url("../icons/css.svg");
 }
 
 .skill-tool[data-app="js"] {
-    --tool-icon: url("icons/js.svg");
+    --tool-icon: url("../icons/js.svg");
 }
 
 .skill-tool[data-app="github"] {
-    --tool-icon: url("icons/github.svg");
+    --tool-icon: url("../icons/github.svg");
 }
 
 /* ==========================================================================
